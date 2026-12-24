@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dar Saffron — Riyadh Restaurant &amp; Café | Demo Concept</title>
+<meta name="description" content="Dar Saffron (دار الزعفران) — a demo concept premium restaurant and café website for Riyadh, created by ZOVAR. Fictional brand; no real bookings.">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('reveal-all')},3500);</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter+Tight:wght@400;600;700;800&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--emerald:#0b2e29;--emerald2:#0e3a32;--charcoal:#17211d;--ivory:#f7f3ea;--cream:#fffaf0;--saffron:#d99a2b;--brass:#c6a15b;--ink:#22302a;--muted:#5d6a62;--line:#e2d7bf;--radius:20px;--shadow:0 18px 44px rgba(11,46,41,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden}body{margin:0;font-family:"Inter Tight","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--ivory);line-height:1.65;overflow-x:hidden}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic","Inter Tight",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.12;color:var(--emerald);margin:0;font-weight:600}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:Amiri,"IBM Plex Sans Arabic",serif;line-height:1.45}
+p{margin:0}img,svg{max-width:100%;display:block}a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;inset-inline-start:16px;top:-60px;background:var(--emerald);color:var(--ivory);padding:12px 18px;border-radius:0 0 12px 12px;z-index:99;transition:top .2s}.skip:focus{top:0}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px;border-radius:6px}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(11,46,41,.96);backdrop-filter:blur(10px);color:var(--ivory);border-bottom:1px solid rgba(198,161,91,.45)}
+.nav{display:flex;align-items:center;gap:14px;min-height:68px;padding-block:8px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;margin-inline-end:auto;min-height:44px}
+.logo svg{width:38px;height:38px;color:var(--brass);flex:none}
+.logo b{font-family:Fraunces,Georgia,serif;letter-spacing:.14em;font-size:1.02rem;display:block;line-height:1.1}
+html[lang=ar] .logo b{font-family:Amiri,serif;letter-spacing:0;font-size:1.25rem}
+.logo small{display:block;color:#d8c9a3;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+html[lang=ar] .logo small{letter-spacing:0;text-transform:none;font-size:.78rem}
+.nav nav{display:none;gap:4px}
+.nav nav a{text-decoration:none;padding:12px 13px;border-radius:999px;font-size:.95rem;color:#eee5cf;min-height:44px;display:inline-flex;align-items:center}
+.nav nav a:hover{background:rgba(247,243,234,.12);color:#fff}
+.lang-btn,.nav-reserve{min-height:44px;border-radius:999px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.lang-btn{background:transparent;color:var(--ivory);border:1px solid rgba(198,161,91,.7)}
+.lang-btn:hover{background:rgba(198,161,91,.18)}
+.nav-reserve{background:var(--saffron);color:#231603;border:1px solid var(--saffron)}
+.nav-reserve:hover{background:#e9ad45}
+@media(min-width:900px){.nav nav{display:flex}}
+@media(max-width:600px){.nav{gap:8px}.logo{gap:8px}.logo svg{width:31px;height:31px}.logo b{font-size:.9rem;letter-spacing:.1em;white-space:nowrap}html[lang=ar] .logo b{font-size:1.12rem}.logo small{display:none}.lang-btn,.nav-reserve{padding:9px 14px;font-size:.93rem;white-space:nowrap}}
+/* hero */
+.hero{background:radial-gradient(900px 520px at 85% -10%,rgba(217,154,43,.28),transparent 60%),linear-gradient(160deg,var(--emerald) 0%,var(--emerald2) 58%,#123f2c 100%);color:var(--ivory);overflow:hidden}
+.hero-grid{display:grid;gap:34px;padding-block:44px 52px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(217,154,43,.75);color:#f3d9a4;border-radius:999px;padding:7px 14px;font-size:.82rem;font-weight:600;letter-spacing:.02em;background:rgba(217,154,43,.1)}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--saffron)}
+.kicker{color:var(--saffron);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin-top:20px}
+html[lang=ar] .kicker{letter-spacing:0;text-transform:none;font-size:.95rem}
+.hero h1{color:var(--ivory);font-size:clamp(2.35rem,8.5vw,4.4rem);margin-top:14px;max-width:12ch}
+html[lang=ar] .hero h1{max-width:16ch}
+.hero-sub{color:#e8dfc9;font-size:1.08rem;max-width:56ch;margin-top:18px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{min-height:52px;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid transparent;cursor:pointer;font:inherit;font-size:1rem;transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:#1faa59;color:#fff}.btn-wa:hover{background:#178a48}
+.btn-outline{border-color:rgba(247,243,234,.55);color:var(--ivory);background:transparent}.btn-outline:hover{border-color:var(--saffron);color:#f3d9a4}
+.btn-ghost{border-color:var(--brass);color:var(--emerald);background:transparent;min-height:48px;padding:11px 20px}
+.btn-ghost:hover{background:rgba(198,161,91,.14)}
+.hero-note{color:#cdbd97;font-size:.88rem;margin-top:14px}
+.hero-art{border:1px solid rgba(198,161,91,.55);border-radius:170px 170px var(--radius) var(--radius);overflow:hidden;box-shadow:var(--shadow);background:var(--emerald2)}
+.hero-art svg{width:100%;height:auto}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:36px;border-top:1px solid rgba(198,161,91,.4);padding-top:22px}
+.stat{padding-inline-end:14px}.stat+.stat{border-inline-start:1px solid rgba(198,161,91,.35);padding-inline-start:16px}
+.stat b{font-family:Fraunces,Georgia,serif;font-size:1.7rem;color:#f3d9a4;display:block;line-height:1.1}
+html[lang=ar] .stat b{font-family:Amiri,serif}
+.stat span{color:#d8c9a3;font-size:.85rem;line-height:1.45;display:block;margin-top:4px}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.05fr .95fr;padding-block:72px 84px}}
+/* sections */
+section{padding-block:64px}section[id],.hero{scroll-margin-top:82px}
+.sec-head{max-width:720px;margin-bottom:36px}
+.sec-head .kicker{margin-top:0;color:#a9761c}
+.sec-head h2{font-size:clamp(1.9rem,6vw,2.9rem);margin-top:12px}
+.sec-head p.sub{color:var(--muted);margin-top:14px;font-size:1.05rem}
+.rule{width:72px;height:2px;background:linear-gradient(90deg,var(--saffron),transparent);margin-top:20px}
+html[dir=rtl] .rule{background:linear-gradient(-90deg,var(--saffron),transparent)}
+.alt{background:var(--cream);border-block:1px solid var(--line)}
+.dark{background:linear-gradient(165deg,var(--emerald),#08231e);color:var(--ivory)}
+.dark h2,.dark h3{color:var(--ivory)}.dark .sec-head p.sub{color:#d8c9a3}.dark .sec-head .kicker{color:var(--saffron)}
+.story-grid{display:grid;gap:30px}
+.story-copy p{color:#3d4a43;font-size:1.06rem}.story-copy p+p{margin-top:16px}
+.pillars{display:grid;gap:14px}
+.pillar{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:22px;border-top:3px solid var(--brass)}
+.pillar h3{font-size:1.25rem;margin-bottom:8px}.pillar p{color:var(--muted)}
+@media(min-width:900px){.story-grid{grid-template-columns:1.1fr .9fr;gap:56px}}
+/* dishes */
+.dish-grid{display:grid;gap:20px}
+.dish{background:#fffdf7;border:1px solid var(--line);border-radius:120px 120px var(--radius) var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.dish:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.dish-art{position:relative;background:radial-gradient(240px 180px at 50% 38%,#fdf3da,#f3e8cd);padding:58px 26px 6px}
+.dish-art svg{width:min(210px,72%);margin-inline:auto;height:auto}
+.pick{position:absolute;top:18px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--emerald);color:#f3d9a4;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+html[lang=ar] .pick{letter-spacing:0;text-transform:none;font-size:.82rem}
+.dish-body{padding:18px 24px 24px;text-align:center}
+.dish-body h3{font-size:1.32rem}.dish-body p{color:var(--muted);margin-top:9px;font-size:.97rem}
+.price{color:#a9761c!important;font-weight:800;font-size:1.08rem;margin-top:14px!important;white-space:nowrap}
+@media(min-width:640px){.dish-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.dish-grid{grid-template-columns:repeat(3,1fr)}}
+/* menu */
+.tabs{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:48px;padding:11px 22px;border-radius:999px;border:1px solid var(--brass);background:transparent;color:var(--emerald);font:inherit;font-weight:700;cursor:pointer}
+.tabs button:hover{background:rgba(198,161,91,.16)}
+.tabs button[aria-selected=true]{background:var(--emerald);color:#f3d9a4;border-color:var(--emerald)}
+.menu-panel{background:#fffdf7;border:1px solid var(--line);border-radius:var(--radius);padding:10px 22px}
+.menu-panel ul{list-style:none;margin:0;padding:0}
+.menu-item{display:flex;align-items:baseline;gap:14px;padding-block:17px}
+.menu-item+.menu-item{border-top:1px solid #eee3c8}
+.menu-item h3{font-size:1.16rem}.menu-item p{color:var(--muted);font-size:.95rem;margin-top:3px;max-width:52ch}
+.menu-item .dots{flex:1;border-bottom:2px dotted #d8c9a3;min-width:22px;transform:translateY(-4px)}
+.menu-item .price{margin-top:0!important}
+.menu-note{color:var(--muted);font-size:.92rem;margin-top:16px}
+@media(min-width:900px){.menu-panel{padding:14px 36px}.menu-panel ul{display:grid;grid-template-columns:1fr 1fr;column-gap:52px}.menu-item:nth-child(2){border-top:none}}
+/* branches */
+.branch-grid{display:grid;gap:20px}
+.branch{background:rgba(247,243,234,.05);border:1px solid rgba(198,161,91,.4);border-radius:110px 110px var(--radius) var(--radius);padding:30px 26px 26px;text-align:center;transition:transform .2s,border-color .2s}
+.branch:hover{transform:translateY(-5px);border-color:var(--saffron)}
+.branch-arch svg{width:46px;height:46px;margin-inline:auto;color:var(--brass)}
+.branch h3{font-size:1.45rem;margin-top:14px}
+.branch .muted{color:#d8c9a3;margin-top:10px}
+.branch .addr{color:#f3d9a4;font-weight:600;margin-top:14px}
+.hours{margin-top:16px;padding-top:16px;border-top:1px solid rgba(198,161,91,.35);color:#e8dfc9;font-size:.95rem}
+.hours strong{display:block;color:var(--saffron);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px}
+html[lang=ar] .hours strong{letter-spacing:0;text-transform:none;font-size:.92rem}
+.branch .btn{margin-top:20px;color:#f3d9a4}
+.branch .btn:hover{background:rgba(198,161,91,.16)}
+@media(min-width:900px){.branch-grid{grid-template-columns:repeat(3,1fr)}}
+/* private */
+.priv-grid{display:grid;gap:20px}
+.priv{border:1px solid var(--line);background:var(--ivory);border-radius:var(--radius);padding:28px 26px;position:relative;overflow:hidden}
+.priv::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--saffron),var(--brass))}
+.priv .cap{color:#a9761c;font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+html[lang=ar] .priv .cap{letter-spacing:0;text-transform:none;font-size:.95rem}
+.priv h3{font-size:1.4rem;margin-block:9px}.priv .muted{color:var(--muted)}
+@media(min-width:900px){.priv-grid{grid-template-columns:repeat(3,1fr)}}
+.center-cta{text-align:center;margin-top:34px}
+.btn-dark{background:var(--emerald);color:#f3d9a4}.btn-dark:hover{background:var(--emerald2)}
+/* reserve */
+.reserve-grid{display:grid;gap:34px;align-items:start}.reserve-grid>*,.hero-grid>*,.story-grid>*,.form-row>*{min-width:0}
+form{background:#fffdf7;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.field{margin-bottom:17px}.field label{display:block;font-weight:700;color:var(--emerald);margin-bottom:7px;font-size:.96rem}
+.field input,.field select,.field textarea{width:100%;min-width:0;min-height:52px;padding:12px 15px;border:1.5px solid #cfc09c;border-radius:13px;font:inherit;background:#fff;color:var(--ink)}
+.field textarea{min-height:84px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(217,154,43,.45);border-color:var(--saffron)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}#fDate,#fTime{padding-inline:11px;font-size:.95rem}
+form .btn{width:100%}
+.form-note{color:var(--muted);font-size:.88rem;margin-top:14px;text-align:center}
+.reserve-side .demo-card{border:1.5px dashed var(--brass);border-radius:var(--radius);padding:24px;background:rgba(217,154,43,.07)}
+.reserve-side h3{font-size:1.35rem;margin-bottom:10px}.reserve-side p{color:#3d4a43}
+.phone{font-size:1.35rem;font-weight:800;color:var(--emerald);letter-spacing:.03em;margin-top:14px;direction:ltr;text-align:start}
+html[dir=rtl] .phone{text-align:right}
+@media(min-width:960px){.reserve-grid{grid-template-columns:.92fr 1.08fr;gap:54px}form{padding:34px}}
+/* faq */
+.faq-list{max-width:820px}
+.faq{border:1px solid var(--line);background:#fffdf7;border-radius:16px;margin-bottom:13px;overflow:hidden}
+.faq summary{cursor:pointer;font-weight:700;color:var(--emerald);padding:19px 22px;min-height:52px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;color:var(--saffron);flex:none;line-height:1}
+.faq[open] summary::after{content:"–"}
+.faq p{padding:0 22px 20px;color:var(--muted)}
+/* footer */
+footer{background:#07211c;color:#d8c9a3;padding-block:52px 40px;border-top:3px solid var(--brass)}
+.foot{display:grid;gap:26px}
+.foot .logo{margin:0}
+.foot-demo{color:var(--ivory);font-family:Fraunces,Georgia,serif;font-size:1.22rem;line-height:1.5}
+html[lang=ar] .foot-demo{font-family:Amiri,serif}
+.foot a.zovar{color:#f3d9a4;font-weight:700;text-underline-offset:4px;display:inline-flex;min-height:44px;align-items:center}
+.foot-note,.foot-copy{font-size:.9rem;color:#b7a982;max-width:68ch}
+@media(min-width:900px){.foot{grid-template-columns:1fr 1.2fr;align-items:start}}
+/* reveal: only hidden when JS is running (html.js), with timed fail-safe */
+html.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+html.js .reveal.in,html.js.reveal-all .reveal{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .reveal{opacity:1;transform:none;transition:none}.btn,.dish,.branch{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Dar Saffron"><svg class="" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 44 V24 a16 16 0 0 1 32 0 V44" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 44 V27 a8 9 0 0 1 16 0 V44" fill="none" stroke="#d99a2b" stroke-width="2.5"/><circle cx="24" cy="34" r="3" fill="#d99a2b"/></svg><span><b data-i18n="brand">DAR SAFFRON</b><small data-i18n="brand_sub">Riyadh · Restaurant & Café</small></span></a>
+    <nav aria-label="Primary">
+      <a href="#story" data-i18n="nav_story">Story</a>
+      <a href="#signature" data-i18n="nav_signature">Signature</a>
+      <a href="#menu" data-i18n="nav_menu">Menu</a>
+      <a href="#branches" data-i18n="nav_branches">Branches</a>
+      <a href="#private" data-i18n="nav_private">Private Dining</a>
+    </nav>
+    <button type="button" class="lang-btn" id="langBtn" aria-label="Switch to Arabic">العربية</button>
+    <a class="nav-reserve" href="#reserve" data-i18n="nav_reserve">Reserve</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge" data-i18n="demo_badge">Demo concept — fictional brand</span>
+      <p class="kicker" data-i18n="hero_kicker">Riyadh · Al Olaya — Hittin — King Abdullah Financial District</p>
+      <h1 data-i18n="hero_h1">Where Najdi heritage meets saffron light.</h1>
+      <p class="hero-sub" data-i18n="hero_sub">A premium restaurant and café concept for Riyadh — slow-cooked lamb, charcoal grills, saffron desserts and Arabic coffee, served beneath carved arches and warm brass light.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="#reserve"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg><span data-i18n="hero_cta_wa">Reserve on WhatsApp</span></a>
+        <a class="btn btn-outline" href="#menu" data-i18n="hero_cta_menu">Explore the menu</a>
+      </div>
+      <p class="hero-note" data-i18n="hero_note">Demo number only — no real bookings are taken on this page.</p>
+      <div class="stats">
+        <div class="stat"><b data-i18n="hero_stat1_n">3</b><span data-i18n="hero_stat1_l">Riyadh branches in this concept</span></div>
+        <div class="stat"><b data-i18n="hero_stat2_n">6</b><span data-i18n="hero_stat2_l">Signature dishes, cooked over fire</span></div>
+        <div class="stat"><b data-i18n="hero_stat3_n">12–12</b><span data-i18n="hero_stat3_l">Open daily, lunch to midnight</span></div>
+      </div>
+    </div>
+    <div class="hero-art"><svg viewBox="0 0 800 620" role="img" aria-labelledby="heroSvgTitle" focusable="false">
+<title id="heroSvgTitle" data-i18n="hero_img_alt">Illustration of Najdi arches, palm trees and a saffron sun over Riyadh</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2e29"/><stop offset=".55" stop-color="#14532d"/><stop offset="1" stop-color="#7a4a21"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe3a3"/><stop offset=".7" stop-color="#e9a83a"/><stop offset="1" stop-color="#d97f26"/></radialGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffdf9e"/><stop offset="1" stop-color="#b96a2c"/></linearGradient>
+<pattern id="dia" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M18 4 L32 18 L18 32 L4 18 Z" fill="none" stroke="#c6a15b" stroke-width="1" opacity=".35"/></pattern>
+</defs>
+<rect width="800" height="620" fill="url(#sky)"/><rect width="800" height="620" fill="url(#dia)"/>
+<circle cx="400" cy="252" r="118" fill="url(#sun)"/>
+<circle cx="400" cy="252" r="142" fill="none" stroke="#c6a15b" stroke-width="1.5" stroke-dasharray="3 9" opacity=".8"/>
+<path d="M0 470 H800 V620 H0 Z" fill="#0e3a32"/><path d="M30 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M66 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M102 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M138 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M174 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M210 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M246 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M282 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M318 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M354 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M390 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M426 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M462 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M498 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M534 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M570 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M606 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M642 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M678 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M714 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M750 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M786 470 l10 -18 l10 18 z" fill="#0e3a32"/><path d="M60 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M60 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M124 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M124 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M188 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M188 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M252 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M252 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M316 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M316 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M380 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M380 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M444 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M444 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M508 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M508 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M572 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M572 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M636 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M636 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M700 505 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/><path d="M700 545 v-16 a8 8 0 0 1 16 0 v16 z" fill="#e9b558" opacity=".85"/>
+<path d="M268 620 V300 a132 150 0 0 1 264 0 V620 Z" fill="#08231e"/>
+<path d="M292 620 V312 a108 126 0 0 1 216 0 V620 Z" fill="url(#glow)"/>
+<path d="M292 620 V312 a108 126 0 0 1 216 0 V620" fill="none" stroke="#f7f3ea" stroke-width="3"/>
+<path d="M268 620 V300 a132 150 0 0 1 264 0 V620" fill="none" stroke="#c6a15b" stroke-width="2"/>
+<g stroke="#5a3418" stroke-width="4" opacity=".55"><path d="M340 620 V360"/><path d="M400 620 V330"/><path d="M460 620 V360"/><path d="M312 470 H488"/></g>
+<ellipse cx="400" cy="596" rx="118" ry="16" fill="#08231e" opacity=".45"/>
+<g><path d="M356 584 h88 l-10 22 h-68 z" fill="#0b2e29"/><ellipse cx="400" cy="584" rx="46" ry="9" fill="#f7f3ea"/>
+<ellipse cx="400" cy="580" rx="30" ry="7" fill="#e8b64c"/><path d="M386 566 q6 -12 0 -22 M404 566 q6 -12 0 -22 M420 566 q6 -12 0 -22" stroke="#f7f3ea" stroke-width="3" fill="none" stroke-linecap="round" opacity=".85"/></g>
+<g transform="translate(120 620) scale(1.05 1.05)" stroke="#08231e" stroke-width="7" fill="none" stroke-linecap="round">
+<path d="M0 0 Q6 -70 2 -128"/><path d="M2 -128 Q-48 -158 -84 -138"/><path d="M2 -128 Q-30 -172 -66 -176"/>
+<path d="M2 -128 Q10 -176 44 -184"/><path d="M2 -128 Q52 -156 86 -132"/><path d="M2 -128 Q-6 -168 -30 -190"/></g><g transform="translate(688 620) scale(-1.05 1.05)" stroke="#08231e" stroke-width="7" fill="none" stroke-linecap="round">
+<path d="M0 0 Q6 -70 2 -128"/><path d="M2 -128 Q-48 -158 -84 -138"/><path d="M2 -128 Q-30 -172 -66 -176"/>
+<path d="M2 -128 Q10 -176 44 -184"/><path d="M2 -128 Q52 -156 86 -132"/><path d="M2 -128 Q-6 -168 -30 -190"/></g><g transform="translate(196 620) scale(0.72 0.72)" stroke="#08231e" stroke-width="7" fill="none" stroke-linecap="round">
+<path d="M0 0 Q6 -70 2 -128"/><path d="M2 -128 Q-48 -158 -84 -138"/><path d="M2 -128 Q-30 -172 -66 -176"/>
+<path d="M2 -128 Q10 -176 44 -184"/><path d="M2 -128 Q52 -156 86 -132"/><path d="M2 -128 Q-6 -168 -30 -190"/></g><g transform="translate(612 620) scale(-0.72 0.72)" stroke="#08231e" stroke-width="7" fill="none" stroke-linecap="round">
+<path d="M0 0 Q6 -70 2 -128"/><path d="M2 -128 Q-48 -158 -84 -138"/><path d="M2 -128 Q-30 -172 -66 -176"/>
+<path d="M2 -128 Q10 -176 44 -184"/><path d="M2 -128 Q52 -156 86 -132"/><path d="M2 -128 Q-6 -168 -30 -190"/></g>
+<g fill="#ffe9bb"><circle cx="120" cy="90" r="2.4"/><circle cx="210" cy="150" r="1.8"/><circle cx="640" cy="84" r="2.4"/><circle cx="706" cy="170" r="1.8"/><circle cx="92" cy="220" r="1.8"/><circle cx="560" cy="120" r="1.6"/></g>
+</svg></div>
+  </div>
+</div>
+
+<!-- STORY -->
+<section id="story">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker" data-i18n="story_kicker">Our story</p>
+    <h2 data-i18n="story_h2">A house built around fire, dates and saffron.</h2><div class="rule"></div></div>
+    <div class="story-grid">
+      <div class="story-copy reveal">
+        <p data-i18n="story_p1">Dar Saffron — “House of Saffron” — is a demo concept for a Riyadh dining house shaped by Najdi architecture: deep arches, carved gypsum, palm timber and courtyards that hold the evening cool. The kitchen follows the same idea — generous, unhurried and rooted in the Peninsula.</p>
+        <p data-i18n="story_p2">Lamb rests for hours over low embers. Rice is smoked, not just seasoned. Coffee is poured from the dallah in small cups, again and again, the way a guest should be received. Nothing here is rushed — that is the luxury.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar reveal"><h3 class="" data-i18n="pillar1_h" >Fire &amp; smoke</h3><p class="" data-i18n="pillar1_p" >Charcoal grills and ember-roasted lamb, finished at the table.</p></article><article class="pillar reveal"><h3 class="" data-i18n="pillar2_h" >Saffron &amp; dates</h3><p class="" data-i18n="pillar2_p" >Golden threads and Sukkari dates thread through rice, sauces and desserts.</p></article><article class="pillar reveal"><h3 class="" data-i18n="pillar3_h" >The coffee ritual</h3><p class="" data-i18n="pillar3_p" >Cardamom Arabic coffee with dates, poured before every meal.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE -->
+<section id="signature" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker" data-i18n="sig_kicker">Signature dishes</p>
+    <h2 data-i18n="sig_h2">Six plates that carry the house.</h2><p class="sub" data-i18n="sig_sub">Prices in Saudi Riyal (SAR). This is a demo menu — dishes and prices are illustrative.</p><div class="rule"></div></div>
+    <div class="dish-grid"><article class="dish reveal"><div class="dish-art"><svg viewBox="0 0 200 200" role="img" aria-hidden="true" focusable="false">
+<circle cx="100" cy="100" r="88" fill="#fffaf0"/><circle cx="100" cy="100" r="88" fill="none" stroke="#c6a15b" stroke-width="2"/>
+<circle cx="100" cy="100" r="66" fill="none" stroke="#e7dcc3" stroke-width="2"/>
+<ellipse cx="100" cy="108" rx="54" ry="42" fill="#b96a2c" opacity=".28"/>
+<ellipse cx="94" cy="102" rx="46" ry="38" fill="#e8b64c"/>
+<circle cx="78" cy="96" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="96" cy="84" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="114" cy="94" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="88" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="108" cy="116" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="126" cy="104" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="70" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/>
+<circle cx="76" cy="82" r="17" fill="#b96a2c"/><circle cx="116" cy="76" r="15" fill="#b96a2c"/>
+<circle cx="128" cy="112" r="16" fill="#b96a2c" opacity=".92"/>
+<circle cx="70" cy="76" r="5" fill="#ffffff" opacity=".35"/><circle cx="111" cy="71" r="4.5" fill="#ffffff" opacity=".35"/>
+<circle cx="122" cy="106" r="5" fill="#ffffff" opacity=".3"/>
+<path d="M54 126 Q100 96 148 120" fill="none" stroke="#8a3324" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<ellipse cx="70" cy="58" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(37 70 58)"/><circle cx="128" cy="52" r="4" fill="#8a3324" opacity=".85"/><ellipse cx="148" cy="96" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(117 148 96)"/><circle cx="96" cy="140" r="4" fill="#8a3324" opacity=".85"/><ellipse cx="52" cy="112" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(37 52 112)"/><circle cx="120" cy="128" r="4" fill="#8a3324" opacity=".85"/><ellipse cx="84" cy="86" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(117 84 86)"/></svg><span class="pick" data-i18n="chef_pick" >House signature</span></div>
+<div class="dish-body"><h3 class="" data-i18n="sig1_h" >Saffron Lamb Mandi</h3><p class="" data-i18n="sig1_p" >Ember-roasted lamb over smoked saffron rice, toasted almonds, raisins and fresh sahawiq.</p>
+<p class="price"><span data-i18n="currency">SAR</span> 145</p></div></article><article class="dish reveal"><div class="dish-art"><svg viewBox="0 0 200 200" role="img" aria-hidden="true" focusable="false">
+<circle cx="100" cy="100" r="88" fill="#fffaf0"/><circle cx="100" cy="100" r="88" fill="none" stroke="#c6a15b" stroke-width="2"/>
+<circle cx="100" cy="100" r="66" fill="none" stroke="#e7dcc3" stroke-width="2"/>
+<ellipse cx="100" cy="108" rx="54" ry="42" fill="#a85a32" opacity=".28"/>
+<ellipse cx="94" cy="102" rx="46" ry="38" fill="#7a3b26"/>
+<circle cx="78" cy="96" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="96" cy="84" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="114" cy="94" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="88" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="108" cy="116" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="126" cy="104" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="70" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/>
+<circle cx="76" cy="82" r="17" fill="#a85a32"/><circle cx="116" cy="76" r="15" fill="#a85a32"/>
+<circle cx="128" cy="112" r="16" fill="#a85a32" opacity=".92"/>
+<circle cx="70" cy="76" r="5" fill="#ffffff" opacity=".35"/><circle cx="111" cy="71" r="4.5" fill="#ffffff" opacity=".35"/>
+<circle cx="122" cy="106" r="5" fill="#ffffff" opacity=".3"/>
+<path d="M54 126 Q100 96 148 120" fill="none" stroke="#d99a2b" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<circle cx="70" cy="58" r="4" fill="#d99a2b" opacity=".85"/><ellipse cx="128" cy="52" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(114 128 52)"/><circle cx="148" cy="96" r="4" fill="#d99a2b" opacity=".85"/><ellipse cx="96" cy="140" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(34 96 140)"/><circle cx="52" cy="112" r="4" fill="#d99a2b" opacity=".85"/><ellipse cx="120" cy="128" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(114 120 128)"/><circle cx="84" cy="86" r="4" fill="#d99a2b" opacity=".85"/></svg><span class="pick" data-i18n="chef_pick" >House signature</span></div>
+<div class="dish-body"><h3 class="" data-i18n="sig2_h" >Charcoal Mixed Grill</h3><p class="" data-i18n="sig2_p" >Lamb chops, kofta and shish tawook over open coals, grilled onion, sumac and warm saj bread.</p>
+<p class="price"><span data-i18n="currency">SAR</span> 165</p></div></article><article class="dish reveal"><div class="dish-art"><svg viewBox="0 0 200 200" role="img" aria-hidden="true" focusable="false">
+<circle cx="100" cy="100" r="88" fill="#fffaf0"/><circle cx="100" cy="100" r="88" fill="none" stroke="#c6a15b" stroke-width="2"/>
+<circle cx="100" cy="100" r="66" fill="none" stroke="#e7dcc3" stroke-width="2"/>
+<ellipse cx="100" cy="108" rx="54" ry="42" fill="#c99a55" opacity=".28"/>
+<ellipse cx="94" cy="102" rx="46" ry="38" fill="#e6d7b8"/>
+<circle cx="78" cy="96" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="96" cy="84" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="114" cy="94" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="88" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="108" cy="116" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="126" cy="104" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="70" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/>
+<circle cx="76" cy="82" r="17" fill="#c99a55"/><circle cx="116" cy="76" r="15" fill="#c99a55"/>
+<circle cx="128" cy="112" r="16" fill="#c99a55" opacity=".92"/>
+<circle cx="70" cy="76" r="5" fill="#ffffff" opacity=".35"/><circle cx="111" cy="71" r="4.5" fill="#ffffff" opacity=".35"/>
+<circle cx="122" cy="106" r="5" fill="#ffffff" opacity=".3"/>
+<path d="M54 126 Q100 96 148 120" fill="none" stroke="#7a4a21" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<ellipse cx="70" cy="58" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(111 70 58)"/><circle cx="128" cy="52" r="4" fill="#7a4a21" opacity=".85"/><ellipse cx="148" cy="96" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(31 148 96)"/><circle cx="96" cy="140" r="4" fill="#7a4a21" opacity=".85"/><ellipse cx="52" cy="112" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(111 52 112)"/><circle cx="120" cy="128" r="4" fill="#7a4a21" opacity=".85"/><ellipse cx="84" cy="86" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(31 84 86)"/></svg></div>
+<div class="dish-body"><h3 class="" data-i18n="sig3_h" >Najdi Jareesh</h3><p class="" data-i18n="sig3_p" >Cracked wheat slowly stirred with laban, topped with caramelised onion, ghee and black lime.</p>
+<p class="price"><span data-i18n="currency">SAR</span> 78</p></div></article><article class="dish reveal"><div class="dish-art"><svg viewBox="0 0 200 200" role="img" aria-hidden="true" focusable="false">
+<circle cx="100" cy="100" r="88" fill="#fffaf0"/><circle cx="100" cy="100" r="88" fill="none" stroke="#c6a15b" stroke-width="2"/>
+<circle cx="100" cy="100" r="66" fill="none" stroke="#e7dcc3" stroke-width="2"/>
+<ellipse cx="100" cy="108" rx="54" ry="42" fill="#d99a2b" opacity=".28"/>
+<ellipse cx="94" cy="102" rx="46" ry="38" fill="#f0e3c8"/>
+<circle cx="78" cy="96" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="96" cy="84" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="114" cy="94" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="88" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="108" cy="116" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="126" cy="104" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="70" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/>
+<circle cx="76" cy="82" r="17" fill="#d99a2b"/><circle cx="116" cy="76" r="15" fill="#d99a2b"/>
+<circle cx="128" cy="112" r="16" fill="#d99a2b" opacity=".92"/>
+<circle cx="70" cy="76" r="5" fill="#ffffff" opacity=".35"/><circle cx="111" cy="71" r="4.5" fill="#ffffff" opacity=".35"/>
+<circle cx="122" cy="106" r="5" fill="#ffffff" opacity=".3"/>
+<path d="M54 126 Q100 96 148 120" fill="none" stroke="#3f6b4f" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<circle cx="70" cy="58" r="4" fill="#3f6b4f" opacity=".85"/><ellipse cx="128" cy="52" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(28 128 52)"/><circle cx="148" cy="96" r="4" fill="#3f6b4f" opacity=".85"/><ellipse cx="96" cy="140" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(108 96 140)"/><circle cx="52" cy="112" r="4" fill="#3f6b4f" opacity=".85"/><ellipse cx="120" cy="128" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(28 120 128)"/><circle cx="84" cy="86" r="4" fill="#3f6b4f" opacity=".85"/></svg></div>
+<div class="dish-body"><h3 class="" data-i18n="sig4_h" >Seared Hammour</h3><p class="" data-i18n="sig4_p" >Gulf hammour with saffron beurre blanc, charred lemon and herb oil.</p>
+<p class="price"><span data-i18n="currency">SAR</span> 132</p></div></article><article class="dish reveal"><div class="dish-art"><svg viewBox="0 0 200 200" role="img" aria-hidden="true" focusable="false">
+<circle cx="100" cy="100" r="88" fill="#fffaf0"/><circle cx="100" cy="100" r="88" fill="none" stroke="#c6a15b" stroke-width="2"/>
+<circle cx="100" cy="100" r="66" fill="none" stroke="#e7dcc3" stroke-width="2"/>
+<ellipse cx="100" cy="108" rx="54" ry="42" fill="#c98a4b" opacity=".28"/>
+<ellipse cx="94" cy="102" rx="46" ry="38" fill="#f3e5cf"/>
+<circle cx="78" cy="96" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="96" cy="84" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="114" cy="94" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="88" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="108" cy="116" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="126" cy="104" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="70" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/>
+<circle cx="76" cy="82" r="17" fill="#c98a4b"/><circle cx="116" cy="76" r="15" fill="#c98a4b"/>
+<circle cx="128" cy="112" r="16" fill="#c98a4b" opacity=".92"/>
+<circle cx="70" cy="76" r="5" fill="#ffffff" opacity=".35"/><circle cx="111" cy="71" r="4.5" fill="#ffffff" opacity=".35"/>
+<circle cx="122" cy="106" r="5" fill="#ffffff" opacity=".3"/>
+<path d="M54 126 Q100 96 148 120" fill="none" stroke="#7d9b5a" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<ellipse cx="70" cy="58" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(25 70 58)"/><circle cx="128" cy="52" r="4" fill="#7d9b5a" opacity=".85"/><ellipse cx="148" cy="96" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(105 148 96)"/><circle cx="96" cy="140" r="4" fill="#7d9b5a" opacity=".85"/><ellipse cx="52" cy="112" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(25 52 112)"/><circle cx="120" cy="128" r="4" fill="#7d9b5a" opacity=".85"/><ellipse cx="84" cy="86" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(105 84 86)"/></svg></div>
+<div class="dish-body"><h3 class="" data-i18n="sig5_h" >Date &amp; Saffron Cheesecake</h3><p class="" data-i18n="sig5_p" >Baked cheesecake on a date-biscuit base, saffron caramel and crushed pistachio.</p>
+<p class="price"><span data-i18n="currency">SAR</span> 48</p></div></article><article class="dish reveal"><div class="dish-art"><svg viewBox="0 0 200 200" role="img" aria-hidden="true" focusable="false">
+<circle cx="100" cy="100" r="88" fill="#fffaf0"/><circle cx="100" cy="100" r="88" fill="none" stroke="#c6a15b" stroke-width="2"/>
+<circle cx="100" cy="100" r="66" fill="none" stroke="#e7dcc3" stroke-width="2"/>
+<ellipse cx="100" cy="108" rx="54" ry="42" fill="#d99a2b" opacity=".28"/>
+<ellipse cx="94" cy="102" rx="46" ry="38" fill="#e9c46a"/>
+<circle cx="78" cy="96" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="96" cy="84" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="114" cy="94" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="88" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="108" cy="116" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="126" cy="104" r="2.6" fill="#fff3d6" opacity=".75"/><circle cx="70" cy="112" r="2.6" fill="#fff3d6" opacity=".75"/>
+<circle cx="76" cy="82" r="17" fill="#d99a2b"/><circle cx="116" cy="76" r="15" fill="#d99a2b"/>
+<circle cx="128" cy="112" r="16" fill="#d99a2b" opacity=".92"/>
+<circle cx="70" cy="76" r="5" fill="#ffffff" opacity=".35"/><circle cx="111" cy="71" r="4.5" fill="#ffffff" opacity=".35"/>
+<circle cx="122" cy="106" r="5" fill="#ffffff" opacity=".3"/>
+<path d="M54 126 Q100 96 148 120" fill="none" stroke="#5a7d3c" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<circle cx="70" cy="58" r="4" fill="#5a7d3c" opacity=".85"/><ellipse cx="128" cy="52" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(102 128 52)"/><circle cx="148" cy="96" r="4" fill="#5a7d3c" opacity=".85"/><ellipse cx="96" cy="140" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(22 96 140)"/><circle cx="52" cy="112" r="4" fill="#5a7d3c" opacity=".85"/><ellipse cx="120" cy="128" rx="9" ry="4.5" fill="#3f6b4f" opacity=".8" transform="rotate(102 120 128)"/><circle cx="84" cy="86" r="4" fill="#5a7d3c" opacity=".85"/></svg></div>
+<div class="dish-body"><h3 class="" data-i18n="sig6_h" >Pistachio Kunafa</h3><p class="" data-i18n="sig6_p" >Crisp kunafa, warm cheese, orange-blossom syrup and a snowfall of pistachio.</p>
+<p class="price"><span data-i18n="currency">SAR</span> 52</p></div></article></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker" data-i18n="menu_kicker">The full menu</p>
+    <h2 data-i18n="menu_h2">From first mezze to last coffee.</h2><div class="rule"></div></div>
+    <div class="tabs" role="tablist" aria-label="Menu categories"><button type="button" role="tab" id="tab-starters" aria-controls="panel-starters" aria-selected="true" tabindex="0" data-tab="starters" data-i18n="tab_starters">Starters</button><button type="button" role="tab" id="tab-mains" aria-controls="panel-mains" aria-selected="false" tabindex="-1" data-tab="mains" data-i18n="tab_mains">Mains</button><button type="button" role="tab" id="tab-grills" aria-controls="panel-grills" aria-selected="false" tabindex="-1" data-tab="grills" data-i18n="tab_grills">Grills</button><button type="button" role="tab" id="tab-desserts" aria-controls="panel-desserts" aria-selected="false" tabindex="-1" data-tab="desserts" data-i18n="tab_desserts">Desserts</button><button type="button" role="tab" id="tab-drinks" aria-controls="panel-drinks" aria-selected="false" tabindex="-1" data-tab="drinks" data-i18n="tab_drinks">Drinks</button></div>
+    <div class="menu-panel" role="tabpanel" id="panel-starters" aria-labelledby="tab-starters"><ul><li class="menu-item"><div><h3 class="" data-i18n="starters1_h" >Roasted Beet Mutabbal</h3><p class="" data-i18n="starters1_p" >Smoked aubergine, beetroot, tahini and walnut oil.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 42</p></li><li class="menu-item"><div><h3 class="" data-i18n="starters2_h" >Crispy Cheese Sambosa</h3><p class="" data-i18n="starters2_p" >Hand-folded pastry, three cheeses, nigella seeds.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 38</p></li><li class="menu-item"><div><h3 class="" data-i18n="starters3_h" >Saffron Lentil Soup</h3><p class="" data-i18n="starters3_p" >Golden lentils, saffron oil, crisp onion and lemon.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 34</p></li><li class="menu-item"><div><h3 class="" data-i18n="starters4_h" >Dar Fattoush</h3><p class="" data-i18n="starters4_p" >Charred flatbread, sumac, pomegranate and herbs.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 44</p></li><li class="menu-item"><div><h3 class="" data-i18n="starters5_h" >Whipped Hummus</h3><p class="" data-i18n="starters5_p" >Silky chickpea, warm chickpeas, paprika oil and saj.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 36</p></li><li class="menu-item"><div><h3 class="" data-i18n="starters6_h" >Grilled Halloumi &amp; Dates</h3><p class="" data-i18n="starters6_p" >Seared halloumi, Sukkari dates, thyme honey.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 54</p></li></ul></div><div class="menu-panel" role="tabpanel" id="panel-mains" aria-labelledby="tab-mains" hidden><ul><li class="menu-item"><div><h3 class="" data-i18n="mains1_h" >Saffron Lamb Mandi</h3><p class="" data-i18n="mains1_p" >Ember-roasted lamb, smoked rice, almonds and sahawiq.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 145</p></li><li class="menu-item"><div><h3 class="" data-i18n="mains2_h" >Chicken Kabsa</h3><p class="" data-i18n="mains2_p" >Spiced rice, roast chicken, black lime and fried onion.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 92</p></li><li class="menu-item"><div><h3 class="" data-i18n="mains3_h" >Seared Hammour</h3><p class="" data-i18n="mains3_p" >Saffron beurre blanc, charred lemon, herb oil.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 132</p></li><li class="menu-item"><div><h3 class="" data-i18n="mains4_h" >Najdi Jareesh</h3><p class="" data-i18n="mains4_p" >Cracked wheat, laban, caramelised onion and ghee.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 78</p></li><li class="menu-item"><div><h3 class="" data-i18n="mains5_h" >Beef Ouzi</h3><p class="" data-i18n="mains5_p" >Slow beef over spiced rice with peas, nuts and yoghurt.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 138</p></li><li class="menu-item"><div><h3 class="" data-i18n="mains6_h" >Smoked Eggplant Moussaka</h3><p class="" data-i18n="mains6_p" >Layered eggplant, tomato, béchamel and pine nuts.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 76</p></li></ul></div><div class="menu-panel" role="tabpanel" id="panel-grills" aria-labelledby="tab-grills" hidden><ul><li class="menu-item"><div><h3 class="" data-i18n="grills1_h" >Charcoal Mixed Grill</h3><p class="" data-i18n="grills1_p" >Lamb chops, kofta, shish tawook and saj bread.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 165</p></li><li class="menu-item"><div><h3 class="" data-i18n="grills2_h" >Lamb Chops</h3><p class="" data-i18n="grills2_p" >Marinated overnight, charcoal-kissed, mint chimichurri.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 155</p></li><li class="menu-item"><div><h3 class="" data-i18n="grills3_h" >Shish Tawook</h3><p class="" data-i18n="grills3_p" >Garlic yoghurt marinade, grilled peppers, toum.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 88</p></li><li class="menu-item"><div><h3 class="" data-i18n="grills4_h" >Lamb Kofta</h3><p class="" data-i18n="grills4_p" >Hand-minced lamb, parsley, sumac onion, tahini.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 96</p></li><li class="menu-item"><div><h3 class="" data-i18n="grills5_h" >Charcoal Ribeye</h3><p class="" data-i18n="grills5_p" >Dry-aged cut, smoked bone-marrow butter, jus.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 210</p></li><li class="menu-item"><div><h3 class="" data-i18n="grills6_h" >Grilled Gulf Prawns</h3><p class="" data-i18n="grills6_p" >Chilli-lime butter, charred lemon, herb rice.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 148</p></li></ul></div><div class="menu-panel" role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" hidden><ul><li class="menu-item"><div><h3 class="" data-i18n="desserts1_h" >Pistachio Kunafa</h3><p class="" data-i18n="desserts1_p" >Warm cheese, orange-blossom syrup, pistachio.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 52</p></li><li class="menu-item"><div><h3 class="" data-i18n="desserts2_h" >Date &amp; Saffron Cheesecake</h3><p class="" data-i18n="desserts2_p" >Saffron caramel, date-biscuit base, pistachio.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 48</p></li><li class="menu-item"><div><h3 class="" data-i18n="desserts3_h" >Umm Ali</h3><p class="" data-i18n="desserts3_p" >Baked pastry, warm milk, nuts and raisins.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 44</p></li><li class="menu-item"><div><h3 class="" data-i18n="desserts4_h" >Saffron Milk Cake</h3><p class="" data-i18n="desserts4_p" >Milk-soaked sponge, saffron cream, rose petals.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 46</p></li><li class="menu-item"><div><h3 class="" data-i18n="desserts5_h" >Arabic Pistachio Ice Cream</h3><p class="" data-i18n="desserts5_p" >Mastic ice cream rolled in crushed pistachio.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 38</p></li><li class="menu-item"><div><h3 class="" data-i18n="desserts6_h" >Luqaimat with Honey</h3><p class="" data-i18n="desserts6_p" >Crisp dumplings, wild honey, sesame.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 36</p></li></ul></div><div class="menu-panel" role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" hidden><ul><li class="menu-item"><div><h3 class="" data-i18n="drinks1_h" >Arabic Coffee Dallah</h3><p class="" data-i18n="drinks1_p" >Cardamom coffee served with Sukkari dates.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 45</p></li><li class="menu-item"><div><h3 class="" data-i18n="drinks2_h" >Saffron Latte</h3><p class="" data-i18n="drinks2_p" >Espresso, steamed milk, saffron and cardamom.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 28</p></li><li class="menu-item"><div><h3 class="" data-i18n="drinks3_h" >Karak Tea</h3><p class="" data-i18n="drinks3_p" >Strong black tea, evaporated milk, warm spices.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 18</p></li><li class="menu-item"><div><h3 class="" data-i18n="drinks4_h" >Mint Lemonade</h3><p class="" data-i18n="drinks4_p" >Fresh lemon, mint and a touch of orange blossom.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 24</p></li><li class="menu-item"><div><h3 class="" data-i18n="drinks5_h" >Date Smoothie</h3><p class="" data-i18n="drinks5_p" >Sukkari dates, laban, cinnamon and honey.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 32</p></li><li class="menu-item"><div><h3 class="" data-i18n="drinks6_h" >Hibiscus Iced Tea</h3><p class="" data-i18n="drinks6_p" >Chilled karkade, mint and citrus.</p></div>
+<span class="dots" aria-hidden="true"></span><p class="price"><span data-i18n="currency">SAR</span> 22</p></li></ul></div>
+    <p class="menu-note" data-i18n="menu_note">Demo menu — dishes and prices in Saudi Riyal (SAR) are illustrative. Please tell us about allergies when you reserve.</p>
+  </div>
+</section>
+
+<!-- BRANCHES -->
+<section id="branches" class="dark">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker" data-i18n="branches_kicker">Branches</p>
+    <h2 data-i18n="branches_h2">Three houses across Riyadh.</h2><p class="sub" data-i18n="branches_sub">Demo locations and hours, shown to illustrate how a real branch page would read.</p><div class="rule"></div></div>
+    <div class="branch-grid"><article class="branch reveal"><div class="branch-arch" aria-hidden="true"><svg class="" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 44 V24 a16 16 0 0 1 32 0 V44" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 44 V27 a8 9 0 0 1 16 0 V44" fill="none" stroke="#d99a2b" stroke-width="2.5"/><circle cx="24" cy="34" r="3" fill="#d99a2b"/></svg></div>
+<h3 class="" data-i18n="branch1_h" >Al Olaya</h3><p class="muted" data-i18n="branch1_p" >The flagship house — main dining hall, courtyard café and the majlis rooms.</p><p class="addr" data-i18n="branch1_addr" >Tahlia Street, Al Olaya District</p>
+<p class="hours"><strong data-i18n="hours_label">Opening hours</strong><span class="" data-i18n="branch1_hours" >Daily 12:00 noon – 12:00 midnight · Friday 1:00 pm – 1:00 am</span></p>
+<a class="btn btn-ghost" href="#reserve" data-branch="1" data-i18n="get_directions">Reserve at this branch</a></article><article class="branch reveal"><div class="branch-arch" aria-hidden="true"><svg class="" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 44 V24 a16 16 0 0 1 32 0 V44" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 44 V27 a8 9 0 0 1 16 0 V44" fill="none" stroke="#d99a2b" stroke-width="2.5"/><circle cx="24" cy="34" r="3" fill="#d99a2b"/></svg></div>
+<h3 class="" data-i18n="branch2_h" >Hittin</h3><p class="muted" data-i18n="branch2_p" >A garden café for slow mornings — breakfast, coffee and shaded terraces.</p><p class="addr" data-i18n="branch2_addr" >Prince Mohammed Ibn Saad Road, Hittin District</p>
+<p class="hours"><strong data-i18n="hours_label">Opening hours</strong><span class="" data-i18n="branch2_hours" >Daily 8:00 am – 12:00 midnight · Breakfast until 12:00 noon</span></p>
+<a class="btn btn-ghost" href="#reserve" data-branch="2" data-i18n="get_directions">Reserve at this branch</a></article><article class="branch reveal"><div class="branch-arch" aria-hidden="true"><svg class="" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 44 V24 a16 16 0 0 1 32 0 V44" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 44 V27 a8 9 0 0 1 16 0 V44" fill="none" stroke="#d99a2b" stroke-width="2.5"/><circle cx="24" cy="34" r="3" fill="#d99a2b"/></svg></div>
+<h3 class="" data-i18n="branch3_h" >King Abdullah Financial District</h3><p class="muted" data-i18n="branch3_p" >A calm dining room above the business district — lunch, private rooms and evening grills.</p><p class="addr" data-i18n="branch3_addr" >King Abdullah Financial District, Al Aqiq</p>
+<p class="hours"><strong data-i18n="hours_label">Opening hours</strong><span class="" data-i18n="branch3_hours" >Sunday–Thursday 7:30 am – 11:00 pm · Friday–Saturday 12:00 noon – 12:00 midnight</span></p>
+<a class="btn btn-ghost" href="#reserve" data-branch="3" data-i18n="get_directions">Reserve at this branch</a></article></div>
+  </div>
+</section>
+
+<!-- PRIVATE -->
+<section id="private" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker" data-i18n="private_kicker">Private dining & events</p>
+    <h2 data-i18n="private_h2">Majlis evenings, made to measure.</h2><p class="sub" data-i18n="private_sub">In this concept, private rooms are booked through WhatsApp with a set menu built around the grill and the dallah.</p><div class="rule"></div></div>
+    <div class="priv-grid"><article class="priv reveal"><p class="cap" data-i18n="priv1_cap" >Up to 18 guests</p><h3 class="" data-i18n="priv1_h" >The Majlis Room</h3><p class="muted" data-i18n="priv1_p" >Low seating, carved arches and a dedicated coffee pourer for family gatherings.</p></article><article class="priv reveal"><p class="cap" data-i18n="priv2_cap" >Up to 40 guests</p><h3 class="" data-i18n="priv2_h" >Saffron Terrace</h3><p class="muted" data-i18n="priv2_p" >Open-air terrace dining under string light, with the charcoal grill in view.</p></article><article class="priv reveal"><p class="cap" data-i18n="priv3_cap" >Up to 120 guests</p><h3 class="" data-i18n="priv3_h" >Full House Buyout</h3><p class="muted" data-i18n="priv3_p" >The whole Al Olaya house for weddings and company evenings, menu by consultation.</p></article></div>
+    <div class="center-cta reveal"><a class="btn btn-dark" href="#reserve" data-i18n="private_cta">Ask about private dining</a></div>
+  </div>
+</section>
+
+<!-- RESERVE -->
+<section id="reserve">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker" data-i18n="reserve_kicker">Reservations</p>
+    <h2 data-i18n="reserve_h2">Reserve your table.</h2><p class="sub" data-i18n="reserve_sub">Fill in the details and we will prepare a WhatsApp message for you. This demo uses the placeholder number +966 50 000 0000 — it does not reach a real restaurant.</p><div class="rule"></div></div>
+    <div class="reserve-grid">
+      <div class="reserve-side reveal">
+        <div class="demo-card">
+          <span class="badge" data-i18n="demo_badge">Demo concept — fictional brand</span>
+          <h3 style="margin-top:16px" data-i18n="brand">DAR SAFFRON</h3>
+          <p data-i18n="footer_tag">Restaurant & café — Riyadh</p>
+          <p class="phone">+966 50 000 0000</p>
+          <p style="margin-top:12px" data-i18n="hero_note">Demo number only — no real bookings are taken on this page.</p>
+        </div>
+      </div>
+      <form id="reserveForm" class="reveal" novalidate="false">
+        <div class="field"><label for="fName" data-i18n="f_name">Your name</label>
+          <input id="fName" name="name" type="text" required autocomplete="name" data-i18n-ph="f_name_ph" placeholder="e.g. Abdullah Alharbi"></div>
+        <div class="field"><label for="fBranch" data-i18n="f_branch">Branch</label>
+          <select id="fBranch" name="branch"><option value="1" data-i18n="branch1_h">Al Olaya</option><option value="2" data-i18n="branch2_h">Hittin</option><option value="3" data-i18n="branch3_h">King Abdullah Financial District</option></select></div>
+        <div class="form-row">
+          <div class="field"><label for="fDate" data-i18n="f_date">Date</label>
+            <input id="fDate" name="date" type="date" required></div>
+          <div class="field"><label for="fTime" data-i18n="f_time">Time</label>
+            <input id="fTime" name="time" type="time" required value="20:00"></div>
+        </div>
+        <div class="field"><label for="fGuests" data-i18n="f_guests">Guests</label>
+          <select id="fGuests" name="guests"><option value="1" data-i18n="guests1">1 guest</option><option value="2" data-i18n="guests2" selected>2 guests</option><option value="3" data-i18n="guests3">3 guests</option><option value="4" data-i18n="guests4">4 guests</option><option value="5" data-i18n="guests5">5 guests</option><option value="6" data-i18n="guests6">6 guests</option><option value="7" data-i18n="guests7">7 guests</option><option value="8" data-i18n="guests8">8 guests</option><option value="9+" data-i18n="guests9">9+ guests (group)</option></select></div>
+        <div class="field"><label for="fNotes" data-i18n="f_notes">Notes (optional)</label>
+          <textarea id="fNotes" name="notes" data-i18n-ph="f_notes_ph" placeholder="Allergies, occasion, seating preference…"></textarea></div>
+        <button type="submit" class="btn btn-wa" data-i18n="f_submit">Send reservation on WhatsApp</button>
+        <p class="form-note" data-i18n="f_demo_note">Demo form — the button opens WhatsApp with a pre-written message to the placeholder number +966 50 000 0000. Nothing is stored on this page.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker" data-i18n="faq_kicker">Frequently asked questions</p>
+    <h2 data-i18n="faq_h2">Good to know before you come.</h2><div class="rule"></div></div>
+    <div class="faq-list"><details class="faq reveal"><summary data-i18n="faq1_q">Do I need a reservation?</summary><p class="" data-i18n="faq1_a" >Walk-ins are welcome in this concept, but Friday and Saturday evenings fill quickly — a WhatsApp reservation guarantees your table and branch.</p></details><details class="faq reveal"><summary data-i18n="faq2_q">Can you host a private event?</summary><p class="" data-i18n="faq2_a" >Yes — the Majlis Room seats up to 18, the Saffron Terrace up to 40, and a full buyout up to 120 guests. Menus are built by consultation.</p></details><details class="faq reveal"><summary data-i18n="faq3_q">Is parking available?</summary><p class="" data-i18n="faq3_a" >In this concept each branch offers on-site parking, with valet service at Al Olaya in the evening.</p></details><details class="faq reveal"><summary data-i18n="faq4_q">Can you accommodate dietary needs?</summary><p class="" data-i18n="faq4_a" >Tell us in the reservation notes — the kitchen concept includes vegetarian, gluten-free and nut-aware preparations.</p></details></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="#top"><svg class="" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 44 V24 a16 16 0 0 1 32 0 V44" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 44 V27 a8 9 0 0 1 16 0 V44" fill="none" stroke="#d99a2b" stroke-width="2.5"/><circle cx="24" cy="34" r="3" fill="#d99a2b"/></svg><span><b data-i18n="brand">DAR SAFFRON</b><small data-i18n="footer_tag">Restaurant & café — Riyadh</small></span></a>
+      <p class="foot-copy" style="margin-top:18px" data-i18n="footer_copy">© 2026 Dar Saffron (demo concept). Illustrations are original vector artwork.</p>
+      <a class="zovar" href="#top" data-i18n="back_top">Back to top</a>
+    </div>
+    <div>
+      <p class="foot-demo" data-i18n="footer_demo">Demo concept created by ZOVAR — One Partner. Every AI System.</p>
+      <a class="zovar" href="https://jaspal000.github.io/zovar-agency/" target="_blank" rel="noopener" data-i18n="footer_zovar_link">See what ZOVAR builds</a>
+      <p class="foot-note" data-i18n="footer_note">Dar Saffron is a fictional brand created to demonstrate a website concept. No real restaurant, bookings, reviews or customers are represented on this page.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const I18N = {"en": {"title": "Dar Saffron — Riyadh Restaurant & Café | Demo Concept", "skip": "Skip to content", "brand": "DAR SAFFRON", "brand_sub": "Riyadh · Restaurant & Café", "nav_story": "Story", "nav_signature": "Signature", "nav_menu": "Menu", "nav_branches": "Branches", "nav_private": "Private Dining", "nav_reserve": "Reserve", "lang_btn": "العربية", "lang_aria": "Switch to Arabic", "demo_badge": "Demo concept — fictional brand", "hero_kicker": "Riyadh · Al Olaya — Hittin — King Abdullah Financial District", "hero_h1": "Where Najdi heritage meets saffron light.", "hero_sub": "A premium restaurant and café concept for Riyadh — slow-cooked lamb, charcoal grills, saffron desserts and Arabic coffee, served beneath carved arches and warm brass light.", "hero_cta_wa": "Reserve on WhatsApp", "hero_cta_menu": "Explore the menu", "hero_note": "Demo number only — no real bookings are taken on this page.", "hero_stat1_n": "3", "hero_stat1_l": "Riyadh branches in this concept", "hero_stat2_n": "6", "hero_stat2_l": "Signature dishes, cooked over fire", "hero_stat3_n": "12–12", "hero_stat3_l": "Open daily, lunch to midnight", "hero_img_alt": "Illustration of Najdi arches, palm trees and a saffron sun over Riyadh", "story_kicker": "Our story", "story_h2": "A house built around fire, dates and saffron.", "story_p1": "Dar Saffron — “House of Saffron” — is a demo concept for a Riyadh dining house shaped by Najdi architecture: deep arches, carved gypsum, palm timber and courtyards that hold the evening cool. The kitchen follows the same idea — generous, unhurried and rooted in the Peninsula.", "story_p2": "Lamb rests for hours over low embers. Rice is smoked, not just seasoned. Coffee is poured from the dallah in small cups, again and again, the way a guest should be received. Nothing here is rushed — that is the luxury.", "pillar1_h": "Fire & smoke", "pillar1_p": "Charcoal grills and ember-roasted lamb, finished at the table.", "pillar2_h": "Saffron & dates", "pillar2_p": "Golden threads and Sukkari dates thread through rice, sauces and desserts.", "pillar3_h": "The coffee ritual", "pillar3_p": "Cardamom Arabic coffee with dates, poured before every meal.", "sig_kicker": "Signature dishes", "sig_h2": "Six plates that carry the house.", "sig_sub": "Prices in Saudi Riyal (SAR). This is a demo menu — dishes and prices are illustrative.", "currency": "SAR", "chef_pick": "House signature", "sig1_h": "Saffron Lamb Mandi", "sig1_p": "Ember-roasted lamb over smoked saffron rice, toasted almonds, raisins and fresh sahawiq.", "sig2_h": "Charcoal Mixed Grill", "sig2_p": "Lamb chops, kofta and shish tawook over open coals, grilled onion, sumac and warm saj bread.", "sig3_h": "Najdi Jareesh", "sig3_p": "Cracked wheat slowly stirred with laban, topped with caramelised onion, ghee and black lime.", "sig4_h": "Seared Hammour", "sig4_p": "Gulf hammour with saffron beurre blanc, charred lemon and herb oil.", "sig5_h": "Date & Saffron Cheesecake", "sig5_p": "Baked cheesecake on a date-biscuit base, saffron caramel and crushed pistachio.", "sig6_h": "Pistachio Kunafa", "sig6_p": "Crisp kunafa, warm cheese, orange-blossom syrup and a snowfall of pistachio.", "menu_kicker": "The full menu", "menu_h2": "From first mezze to last coffee.", "menu_note": "Demo menu — dishes and prices in Saudi Riyal (SAR) are illustrative. Please tell us about allergies when you reserve.", "tab_starters": "Starters", "starters1_h": "Roasted Beet Mutabbal", "starters1_p": "Smoked aubergine, beetroot, tahini and walnut oil.", "starters2_h": "Crispy Cheese Sambosa", "starters2_p": "Hand-folded pastry, three cheeses, nigella seeds.", "starters3_h": "Saffron Lentil Soup", "starters3_p": "Golden lentils, saffron oil, crisp onion and lemon.", "starters4_h": "Dar Fattoush", "starters4_p": "Charred flatbread, sumac, pomegranate and herbs.", "starters5_h": "Whipped Hummus", "starters5_p": "Silky chickpea, warm chickpeas, paprika oil and saj.", "starters6_h": "Grilled Halloumi & Dates", "starters6_p": "Seared halloumi, Sukkari dates, thyme honey.", "tab_mains": "Mains", "mains1_h": "Saffron Lamb Mandi", "mains1_p": "Ember-roasted lamb, smoked rice, almonds and sahawiq.", "mains2_h": "Chicken Kabsa", "mains2_p": "Spiced rice, roast chicken, black lime and fried onion.", "mains3_h": "Seared Hammour", "mains3_p": "Saffron beurre blanc, charred lemon, herb oil.", "mains4_h": "Najdi Jareesh", "mains4_p": "Cracked wheat, laban, caramelised onion and ghee.", "mains5_h": "Beef Ouzi", "mains5_p": "Slow beef over spiced rice with peas, nuts and yoghurt.", "mains6_h": "Smoked Eggplant Moussaka", "mains6_p": "Layered eggplant, tomato, béchamel and pine nuts.", "tab_grills": "Grills", "grills1_h": "Charcoal Mixed Grill", "grills1_p": "Lamb chops, kofta, shish tawook and saj bread.", "grills2_h": "Lamb Chops", "grills2_p": "Marinated overnight, charcoal-kissed, mint chimichurri.", "grills3_h": "Shish Tawook", "grills3_p": "Garlic yoghurt marinade, grilled peppers, toum.", "grills4_h": "Lamb Kofta", "grills4_p": "Hand-minced lamb, parsley, sumac onion, tahini.", "grills5_h": "Charcoal Ribeye", "grills5_p": "Dry-aged cut, smoked bone-marrow butter, jus.", "grills6_h": "Grilled Gulf Prawns", "grills6_p": "Chilli-lime butter, charred lemon, herb rice.", "tab_desserts": "Desserts", "desserts1_h": "Pistachio Kunafa", "desserts1_p": "Warm cheese, orange-blossom syrup, pistachio.", "desserts2_h": "Date & Saffron Cheesecake", "desserts2_p": "Saffron caramel, date-biscuit base, pistachio.", "desserts3_h": "Umm Ali", "desserts3_p": "Baked pastry, warm milk, nuts and raisins.", "desserts4_h": "Saffron Milk Cake", "desserts4_p": "Milk-soaked sponge, saffron cream, rose petals.", "desserts5_h": "Arabic Pistachio Ice Cream", "desserts5_p": "Mastic ice cream rolled in crushed pistachio.", "desserts6_h": "Luqaimat with Honey", "desserts6_p": "Crisp dumplings, wild honey, sesame.", "tab_drinks": "Drinks", "drinks1_h": "Arabic Coffee Dallah", "drinks1_p": "Cardamom coffee served with Sukkari dates.", "drinks2_h": "Saffron Latte", "drinks2_p": "Espresso, steamed milk, saffron and cardamom.", "drinks3_h": "Karak Tea", "drinks3_p": "Strong black tea, evaporated milk, warm spices.", "drinks4_h": "Mint Lemonade", "drinks4_p": "Fresh lemon, mint and a touch of orange blossom.", "drinks5_h": "Date Smoothie", "drinks5_p": "Sukkari dates, laban, cinnamon and honey.", "drinks6_h": "Hibiscus Iced Tea", "drinks6_p": "Chilled karkade, mint and citrus.", "branches_kicker": "Branches", "branches_h2": "Three houses across Riyadh.", "branches_sub": "Demo locations and hours, shown to illustrate how a real branch page would read.", "hours_label": "Opening hours", "get_directions": "Reserve at this branch", "branch1_h": "Al Olaya", "branch1_p": "The flagship house — main dining hall, courtyard café and the majlis rooms.", "branch1_addr": "Tahlia Street, Al Olaya District", "branch1_hours": "Daily 12:00 noon – 12:00 midnight · Friday 1:00 pm – 1:00 am", "branch2_h": "Hittin", "branch2_p": "A garden café for slow mornings — breakfast, coffee and shaded terraces.", "branch2_addr": "Prince Mohammed Ibn Saad Road, Hittin District", "branch2_hours": "Daily 8:00 am – 12:00 midnight · Breakfast until 12:00 noon", "branch3_h": "King Abdullah Financial District", "branch3_p": "A calm dining room above the business district — lunch, private rooms and evening grills.", "branch3_addr": "King Abdullah Financial District, Al Aqiq", "branch3_hours": "Sunday–Thursday 7:30 am – 11:00 pm · Friday–Saturday 12:00 noon – 12:00 midnight", "private_kicker": "Private dining & events", "private_h2": "Majlis evenings, made to measure.", "private_sub": "In this concept, private rooms are booked through WhatsApp with a set menu built around the grill and the dallah.", "priv1_h": "The Majlis Room", "priv1_cap": "Up to 18 guests", "priv1_p": "Low seating, carved arches and a dedicated coffee pourer for family gatherings.", "priv2_h": "Saffron Terrace", "priv2_cap": "Up to 40 guests", "priv2_p": "Open-air terrace dining under string light, with the charcoal grill in view.", "priv3_h": "Full House Buyout", "priv3_cap": "Up to 120 guests", "priv3_p": "The whole Al Olaya house for weddings and company evenings, menu by consultation.", "private_cta": "Ask about private dining", "reserve_kicker": "Reservations", "reserve_h2": "Reserve your table.", "reserve_sub": "Fill in the details and we will prepare a WhatsApp message for you. This demo uses the placeholder number +966 50 000 0000 — it does not reach a real restaurant.", "f_name": "Your name", "f_name_ph": "e.g. Abdullah Alharbi", "f_branch": "Branch", "f_date": "Date", "f_time": "Time", "f_guests": "Guests", "f_notes": "Notes (optional)", "f_notes_ph": "Allergies, occasion, seating preference…", "f_submit": "Send reservation on WhatsApp", "f_demo_note": "Demo form — the button opens WhatsApp with a pre-written message to the placeholder number +966 50 000 0000. Nothing is stored on this page.", "guests1": "1 guest", "guests2": "2 guests", "guests3": "3 guests", "guests4": "4 guests", "guests5": "5 guests", "guests6": "6 guests", "guests7": "7 guests", "guests8": "8 guests", "guests9": "9+ guests (group)", "faq_kicker": "Frequently asked questions", "faq_h2": "Good to know before you come.", "faq1_q": "Do I need a reservation?", "faq1_a": "Walk-ins are welcome in this concept, but Friday and Saturday evenings fill quickly — a WhatsApp reservation guarantees your table and branch.", "faq2_q": "Can you host a private event?", "faq2_a": "Yes — the Majlis Room seats up to 18, the Saffron Terrace up to 40, and a full buyout up to 120 guests. Menus are built by consultation.", "faq3_q": "Is parking available?", "faq3_a": "In this concept each branch offers on-site parking, with valet service at Al Olaya in the evening.", "faq4_q": "Can you accommodate dietary needs?", "faq4_a": "Tell us in the reservation notes — the kitchen concept includes vegetarian, gluten-free and nut-aware preparations.", "footer_tag": "Restaurant & café — Riyadh", "footer_demo": "Demo concept created by ZOVAR — One Partner. Every AI System.", "footer_note": "Dar Saffron is a fictional brand created to demonstrate a website concept. No real restaurant, bookings, reviews or customers are represented on this page.", "footer_zovar_link": "See what ZOVAR builds", "footer_copy": "© 2026 Dar Saffron (demo concept). Illustrations are original vector artwork.", "back_top": "Back to top"}, "ar": {"title": "دار الزعفران — مطعم ومقهى في الرياض | مفهوم تجريبي", "skip": "تخطَّ إلى المحتوى", "brand": "دار الزعفران", "brand_sub": "الرياض · مطعم ومقهى", "nav_story": "قصتنا", "nav_signature": "أطباقنا المميزة", "nav_menu": "القائمة", "nav_branches": "الفروع", "nav_private": "الضيافة الخاصة", "nav_reserve": "احجز", "lang_btn": "English", "lang_aria": "التبديل إلى الإنجليزية", "demo_badge": "مفهوم تجريبي — علامة افتراضية", "hero_kicker": "الرياض · العليا — حطين — مركز الملك عبدالله المالي", "hero_h1": "حيث يلتقي تراث نجد بنور الزعفران.", "hero_sub": "مفهوم مطعم ومقهى فاخر في الرياض — لحم مطهو على مهل، ومشويات على الفحم، وحلويات بالزعفران وقهوة عربية، تُقدَّم تحت أقواس مزخرفة وإضاءة نحاسية دافئة.", "hero_cta_wa": "احجز عبر واتساب", "hero_cta_menu": "استكشف القائمة", "hero_note": "رقم تجريبي فقط — لا تُستقبل حجوزات حقيقية عبر هذه الصفحة.", "hero_stat1_n": "٣", "hero_stat1_l": "فروع في الرياض ضمن هذا المفهوم", "hero_stat2_n": "٦", "hero_stat2_l": "أطباق مميزة تُطهى على النار", "hero_stat3_n": "١٢–١٢", "hero_stat3_l": "مفتوح يومياً من الظهر حتى منتصف الليل", "hero_img_alt": "رسم توضيحي لأقواس نجدية ونخيل وشمس بلون الزعفران فوق الرياض", "story_kicker": "قصتنا", "story_h2": "بيتٌ بُني حول النار والتمر والزعفران.", "story_p1": "دار الزعفران مفهوم تجريبي لبيت ضيافة في الرياض مستوحى من العمارة النجدية: أقواس عميقة، وجصّ منحوت، وخشب النخيل، وأفنية تحتفظ ببرودة المساء. والمطبخ على الفكرة نفسها — كريم، هادئ، ومتجذّر في جزيرة العرب.", "story_p2": "يستريح اللحم ساعاتٍ فوق جمر هادئ، ويُدخَّن الأرز لا يُتبَّل فقط، وتُصبّ القهوة من الدلّة في فناجين صغيرة مرة بعد مرة كما يليق باستقبال الضيف. لا شيء هنا على عجل — فتلك هي الفخامة.", "pillar1_h": "النار والدخان", "pillar1_p": "مشويات على الفحم ولحم يُشوى على الجمر ويُقدَّم عند الطاولة.", "pillar2_h": "الزعفران والتمر", "pillar2_p": "خيوط ذهبية وتمر سكري يسريان في الأرز والصلصات والحلويات.", "pillar3_h": "طقس القهوة", "pillar3_p": "قهوة عربية بالهيل مع التمر، تُصبّ قبل كل وجبة.", "sig_kicker": "الأطباق المميزة", "sig_h2": "ستة أطباق تحمل اسم البيت.", "sig_sub": "الأسعار بالريال السعودي. هذه قائمة تجريبية — الأطباق والأسعار توضيحية.", "currency": "ريال", "chef_pick": "توقيع البيت", "sig1_h": "مندي لحم بالزعفران", "sig1_p": "لحم مشوي على الجمر فوق أرز مدخّن بالزعفران، مع لوز محمّص وزبيب وسحاوق طازج.", "sig2_h": "مشكّل مشويات على الفحم", "sig2_p": "ريش لحم وكفتة وشيش طاووق على فحم مكشوف، مع بصل مشوي وسماق وخبز صاج دافئ.", "sig3_h": "جريش نجدي", "sig3_p": "قمح مجروش يُحرَّك على مهل مع اللبن، يعلوه بصل مكرمل وسمن وليمون أسود.", "sig4_h": "هامور مشوّح", "sig4_p": "هامور خليجي مع صلصة زبدة بالزعفران وليمون مشوي وزيت أعشاب.", "sig5_h": "تشيز كيك التمر والزعفران", "sig5_p": "تشيز كيك مخبوز على قاعدة بسكويت بالتمر، مع كراميل الزعفران وفستق مجروش.", "sig6_h": "كنافة بالفستق", "sig6_p": "كنافة مقرمشة وجبن دافئ وقطر بماء زهر البرتقال وثلج من الفستق.", "menu_kicker": "القائمة الكاملة", "menu_h2": "من أول مازة إلى آخر فنجان قهوة.", "menu_note": "قائمة تجريبية — الأطباق والأسعار بالريال السعودي توضيحية. يُرجى إخبارنا عن أي حساسية عند الحجز.", "tab_starters": "المقبلات", "starters1_h": "متبل الشمندر المشوي", "starters1_p": "باذنجان مدخّن وشمندر وطحينة وزيت جوز.", "starters2_h": "سمبوسة جبن مقرمشة", "starters2_p": "عجينة تُطوى يدوياً، ثلاثة أجبان وحبة البركة.", "starters3_h": "شوربة عدس بالزعفران", "starters3_p": "عدس ذهبي وزيت زعفران وبصل مقرمش وليمون.", "starters4_h": "فتوش الدار", "starters4_p": "خبز مشوي وسماق ورمان وأعشاب.", "starters5_h": "حمص مخفوق", "starters5_p": "حمص حريري وحمص دافئ وزيت بابريكا وخبز صاج.", "starters6_h": "حلومي مشوي وتمر", "starters6_p": "حلومي مشوّح وتمر سكري وعسل بالزعتر.", "tab_mains": "الأطباق الرئيسية", "mains1_h": "مندي لحم بالزعفران", "mains1_p": "لحم على الجمر وأرز مدخّن ولوز وسحاوق.", "mains2_h": "كبسة دجاج", "mains2_p": "أرز متبّل ودجاج محمّر وليمون أسود وبصل مقلي.", "mains3_h": "هامور مشوّح", "mains3_p": "صلصة زبدة بالزعفران وليمون مشوي وزيت أعشاب.", "mains4_h": "جريش نجدي", "mains4_p": "قمح مجروش ولبن وبصل مكرمل وسمن.", "mains5_h": "أوزي لحم بقري", "mains5_p": "لحم بقري مطهو ببطء فوق أرز متبّل مع بازلاء ومكسرات وزبادي.", "mains6_h": "مسقعة باذنجان مدخّن", "mains6_p": "طبقات باذنجان وطماطم وبشاميل وصنوبر.", "tab_grills": "المشويات", "grills1_h": "مشكّل مشويات على الفحم", "grills1_p": "ريش لحم وكفتة وشيش طاووق وخبز صاج.", "grills2_h": "ريش لحم", "grills2_p": "متبلة طوال الليل، تلمسها نار الفحم، مع صلصة نعناع.", "grills3_h": "شيش طاووق", "grills3_p": "تتبيلة زبادي بالثوم وفلفل مشوي وثومية.", "grills4_h": "كفتة لحم", "grills4_p": "لحم مفروم يدوياً وبقدونس وبصل بالسماق وطحينة.", "grills5_h": "ريب آي على الفحم", "grills5_p": "قطعة معتّقة وزبدة نخاع مدخّنة وصلصة لحم.", "grills6_h": "روبيان خليجي مشوي", "grills6_p": "زبدة بالفلفل والليمون وليمون مشوي وأرز بالأعشاب.", "tab_desserts": "الحلويات", "desserts1_h": "كنافة بالفستق", "desserts1_p": "جبن دافئ وقطر بماء زهر البرتقال وفستق.", "desserts2_h": "تشيز كيك التمر والزعفران", "desserts2_p": "كراميل زعفران وقاعدة بسكويت بالتمر وفستق.", "desserts3_h": "أم علي", "desserts3_p": "معجنات مخبوزة وحليب دافئ ومكسرات وزبيب.", "desserts4_h": "كيكة حليب بالزعفران", "desserts4_p": "إسفنج منقوع بالحليب وكريمة زعفران وبتلات ورد.", "desserts5_h": "بوظة عربية بالفستق", "desserts5_p": "بوظة بالمستكة ملفوفة بالفستق المجروش.", "desserts6_h": "لقيمات بالعسل", "desserts6_p": "لقيمات مقرمشة وعسل بري وسمسم.", "tab_drinks": "المشروبات", "drinks1_h": "دلّة قهوة عربية", "drinks1_p": "قهوة بالهيل تُقدَّم مع تمر سكري.", "drinks2_h": "لاتيه بالزعفران", "drinks2_p": "إسبريسو وحليب مبخّر وزعفران وهيل.", "drinks3_h": "شاي كرك", "drinks3_p": "شاي أسود قوي وحليب مبخّر وبهارات دافئة.", "drinks4_h": "ليموناضة بالنعناع", "drinks4_p": "ليمون طازج ونعناع ولمسة ماء زهر البرتقال.", "drinks5_h": "سموثي التمر", "drinks5_p": "تمر سكري ولبن وقرفة وعسل.", "drinks6_h": "شاي كركديه مثلج", "drinks6_p": "كركديه بارد ونعناع وحمضيات.", "branches_kicker": "الفروع", "branches_h2": "ثلاثة بيوت في أنحاء الرياض.", "branches_sub": "مواقع وساعات تجريبية، تُعرض لتوضيح شكل صفحة فروع حقيقية.", "hours_label": "ساعات العمل", "get_directions": "احجز في هذا الفرع", "branch1_h": "العليا", "branch1_p": "البيت الرئيسي — قاعة الطعام الكبرى ومقهى الفناء وقاعات المجلس.", "branch1_addr": "شارع التحلية، حي العليا", "branch1_hours": "يومياً ١٢ ظهراً – ١٢ منتصف الليل · الجمعة ١ ظهراً – ١ فجراً", "branch2_h": "حطين", "branch2_p": "مقهى حديقة لصباحات هادئة — فطور وقهوة وشرفات مظللة.", "branch2_addr": "طريق الأمير محمد بن سعد، حي حطين", "branch2_hours": "يومياً ٨ صباحاً – ١٢ منتصف الليل · الفطور حتى ١٢ ظهراً", "branch3_h": "مركز الملك عبدالله المالي", "branch3_p": "قاعة طعام هادئة فوق حي الأعمال — غداء وقاعات خاصة ومشويات مسائية.", "branch3_addr": "مركز الملك عبدالله المالي، العقيق", "branch3_hours": "الأحد–الخميس ٧:٣٠ صباحاً – ١١ مساءً · الجمعة–السبت ١٢ ظهراً – ١٢ منتصف الليل", "private_kicker": "الضيافة الخاصة والمناسبات", "private_h2": "أمسيات مجلس، تُصمَّم على مقاسكم.", "private_sub": "في هذا المفهوم، تُحجز القاعات الخاصة عبر واتساب مع قائمة محددة تدور حول المشويات والدلّة.", "priv1_h": "قاعة المجلس", "priv1_cap": "حتى ١٨ ضيفاً", "priv1_p": "جلسات أرضية وأقواس مزخرفة وساقي قهوة خاص للمناسبات العائلية.", "priv2_h": "شرفة الزعفران", "priv2_cap": "حتى ٤٠ ضيفاً", "priv2_p": "عشاء في الهواء الطلق تحت إضاءة دافئة، ومشواة الفحم على مرأى الضيوف.", "priv3_h": "حجز البيت كاملاً", "priv3_cap": "حتى ١٢٠ ضيفاً", "priv3_p": "بيت العليا كاملاً للأعراس وأمسيات الشركات، والقائمة بالتشاور.", "private_cta": "اسأل عن الضيافة الخاصة", "reserve_kicker": "الحجوزات", "reserve_h2": "احجز طاولتك.", "reserve_sub": "املأ التفاصيل وسنجهّز لك رسالة واتساب. يستخدم هذا العرض التجريبي الرقم الافتراضي ‎+966 50 000 0000‎ — ولا يصل إلى مطعم حقيقي.", "f_name": "الاسم", "f_name_ph": "مثال: عبدالله الحربي", "f_branch": "الفرع", "f_date": "التاريخ", "f_time": "الوقت", "f_guests": "عدد الضيوف", "f_notes": "ملاحظات (اختياري)", "f_notes_ph": "حساسية، مناسبة، تفضيل جلوس…", "f_submit": "إرسال الحجز عبر واتساب", "f_demo_note": "نموذج تجريبي — يفتح الزر واتساب برسالة جاهزة إلى الرقم الافتراضي ‎+966 50 000 0000‎. لا يُحفظ شيء في هذه الصفحة.", "guests1": "ضيف واحد", "guests2": "ضيفان", "guests3": "٣ ضيوف", "guests4": "٤ ضيوف", "guests5": "٥ ضيوف", "guests6": "٦ ضيوف", "guests7": "٧ ضيوف", "guests8": "٨ ضيوف", "guests9": "٩+ ضيوف (مجموعة)", "faq_kicker": "الأسئلة الشائعة", "faq_h2": "من الجيد معرفته قبل الحضور.", "faq1_q": "هل أحتاج إلى حجز؟", "faq1_a": "في هذا المفهوم نرحّب بالحضور دون حجز، لكن أمسيات الجمعة والسبت تمتلئ بسرعة — وحجز واتساب يضمن طاولتك وفرعك.", "faq2_q": "هل يمكنكم استضافة مناسبة خاصة؟", "faq2_a": "نعم — قاعة المجلس حتى ١٨ ضيفاً، وشرفة الزعفران حتى ٤٠، وحجز البيت كاملاً حتى ١٢٠ ضيفاً. وتُبنى القوائم بالتشاور.", "faq3_q": "هل تتوفر مواقف؟", "faq3_a": "في هذا المفهوم يوفر كل فرع مواقف في الموقع، مع خدمة صفّ سيارات في العليا مساءً.", "faq4_q": "هل تراعون الاحتياجات الغذائية؟", "faq4_a": "أخبرونا في ملاحظات الحجز — يشمل مفهوم المطبخ خيارات نباتية وخالية من الغلوتين ومراعية للمكسرات.", "footer_tag": "مطعم ومقهى — الرياض", "footer_demo": "مفهوم تجريبي من إعداد ZOVAR — شريك واحد. كل أنظمة الذكاء الاصطناعي.", "footer_note": "دار الزعفران علامة افتراضية أُنشئت لعرض مفهوم موقع إلكتروني. لا يمثل هذا الموقع مطعماً حقيقياً ولا حجوزات أو تقييمات أو عملاء حقيقيين.", "footer_zovar_link": "شاهد ما تبنيه ZOVAR", "footer_copy": "© ٢٠٢٦ دار الزعفران (مفهوم تجريبي). الرسوم أعمال متجهية أصلية.", "back_top": "العودة إلى الأعلى"}};
+const WA_NUMBER = "966500000000"; // demo placeholder +966 50 000 0000
+let lang = "en";
+function applyLang(next){
+  lang = next;
+  const dict = I18N[lang];
+  document.documentElement.lang = lang === "ar" ? "ar" : "en";
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = dict.title;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const v = dict[el.getAttribute("data-i18n")];
+    if(v !== undefined) el.textContent = v;
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{
+    const v = dict[el.getAttribute("data-i18n-ph")];
+    if(v !== undefined) el.setAttribute("placeholder", v);
+  });
+  const btn = document.getElementById("langBtn");
+  btn.textContent = dict.lang_btn;
+  btn.setAttribute("aria-label", dict.lang_aria);
+  try{ localStorage.setItem("dar-saffron-lang", lang); }catch(e){}
+}
+document.getElementById("langBtn").addEventListener("click", ()=>applyLang(lang === "en" ? "ar" : "en"));
+try{ const saved = localStorage.getItem("dar-saffron-lang"); if(saved === "ar") applyLang("ar"); }catch(e){}
+
+/* Menu tabs */
+const tabs = Array.from(document.querySelectorAll("[data-tab]"));
+function selectTab(tab, focus){
+  tabs.forEach(t=>{
+    const on = t === tab;
+    t.setAttribute("aria-selected", on ? "true" : "false");
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById("panel-" + t.getAttribute("data-tab")).hidden = !on;
+  });
+  if(focus) tab.focus();
+}
+tabs.forEach((tab,i)=>{
+  tab.addEventListener("click", ()=>selectTab(tab,false));
+  tab.addEventListener("keydown", e=>{
+    const rtl = document.documentElement.dir === "rtl";
+    let j = null;
+    if(e.key === "ArrowRight") j = (i + (rtl ? -1 : 1) + tabs.length) % tabs.length;
+    if(e.key === "ArrowLeft") j = (i + (rtl ? 1 : -1) + tabs.length) % tabs.length;
+    if(e.key === "Home") j = 0;
+    if(e.key === "End") j = tabs.length - 1;
+    if(j !== null){ e.preventDefault(); selectTab(tabs[j], true); }
+  });
+});
+
+/* Branch shortcut buttons pre-select the branch in the form */
+document.querySelectorAll("[data-branch]").forEach(a=>{
+  a.addEventListener("click", ()=>{
+    document.getElementById("fBranch").value = a.getAttribute("data-branch");
+  });
+});
+
+/* Reservation -> WhatsApp deep link (demo placeholder number) */
+document.getElementById("reserveForm").addEventListener("submit", e=>{
+  e.preventDefault();
+  const name = document.getElementById("fName").value.trim();
+  const branchSel = document.getElementById("fBranch");
+  const branch = branchSel.options[branchSel.selectedIndex].textContent.trim();
+  const date = document.getElementById("fDate").value;
+  const time = document.getElementById("fTime").value;
+  const guestsSel = document.getElementById("fGuests");
+  const guests = guestsSel.options[guestsSel.selectedIndex].textContent.trim();
+  const notes = document.getElementById("fNotes").value.trim();
+  const lines = lang === "ar"
+    ? ["مرحباً دار الزعفران، أود حجز طاولة.","الاسم: " + name,"الفرع: " + branch,"التاريخ: " + date,"الوقت: " + time,"عدد الضيوف: " + guests]
+    : ["Hello Dar Saffron, I would like to reserve a table.","Name: " + name,"Branch: " + branch,"Date: " + date,"Time: " + time,"Guests: " + guests];
+  if(notes) lines.push((lang === "ar" ? "ملاحظات: " : "Notes: ") + notes);
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+});
+(function(){ const d=document.getElementById("fDate"); const t=new Date(); d.min=t.toISOString().slice(0,10); })();
+
+/* Reveal on scroll (fail-safe timer in <head> reveals everything if this fails) */
+if("IntersectionObserver" in window){
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+  },{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+}else{
+  document.documentElement.classList.add("reveal-all");
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAYAN Estates — Dubai Luxury Real Estate | Demo Concept by ZOVAR</title>
+<meta name="description" content="LAYAN Estates is a fictional demo concept for a Dubai luxury real-estate brokerage, created by ZOVAR. Curated villas, penthouses and apartments across Palm Jumeirah, Downtown Dubai and Dubai Marina.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141310; --ink2:#1c1a16; --ink3:#26231d;
+  --ivory:#f7f3ea; --ivory2:#efe7d7; --paper:#fbf8f1;
+  --brass:#c6a15b; --brass2:#a9823f; --brass-soft:rgba(198,161,91,.16);
+  --muted:#6f6a5e; --muted-d:#b8b0a0;
+  --line:rgba(20,19,16,.13); --line-d:rgba(247,243,234,.16);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --r:18px; --shadow:0 24px 60px -24px rgba(20,19,16,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+[dir="rtl"] body{letter-spacing:0}
+
+/* reveal — visible by default; JS adds .js then observer reveals */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- nav ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(20,19,16,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-d);color:var(--ivory)}
+.nav{display:flex;align-items:center;gap:18px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;margin-inline-end:auto}
+.mark{width:40px;height:40px;flex:none;border:1px solid var(--brass);display:grid;place-items:center;font-family:var(--serif);font-size:22px;color:var(--brass);border-radius:2px}
+.brand b{font-family:var(--serif);font-weight:500;font-size:21px;letter-spacing:.14em;display:block;line-height:1.1}
+.brand small{font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted-d)}
+.navlinks{display:none;gap:30px;font-size:13.5px;letter-spacing:.06em}
+.navlinks a{padding:12px 2px;color:var(--ivory2);border-bottom:1px solid transparent;transition:.25s}
+.navlinks a:hover{color:var(--brass);border-color:var(--brass)}
+.langbtn{min-height:44px;padding:10px 18px;border:1px solid var(--brass);background:transparent;color:var(--ivory);border-radius:999px;cursor:pointer;font-size:13.5px;letter-spacing:.04em;transition:.25s}
+.langbtn:hover{background:var(--brass);color:var(--ink)}
+.navcta{display:none;min-height:44px;align-items:center;padding:10px 20px;background:var(--brass);color:var(--ink);border-radius:999px;font-weight:600;font-size:13.5px;transition:.25s}
+.navcta:hover{background:var(--ivory)}
+@media(min-width:900px){.navlinks{display:flex}.navcta{display:inline-flex}}
+
+/* ---------- hero ---------- */
+.hero{background:radial-gradient(900px 560px at 88% -6%,rgba(198,161,91,.28) 0%,transparent 55%),radial-gradient(760px 520px at 4% 108%,rgba(46,107,98,.32) 0%,transparent 58%),linear-gradient(180deg,#191611 0%,#141310 58%,#1d1a14 100%);color:var(--ivory);position:relative;overflow:hidden}
+.hero-in{padding:52px 0 142px;position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
+.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(198,161,91,.55);color:#e8d5ae;border-radius:999px;padding:8px 16px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--brass);flex:none}
+.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(42px,7.6vw,74px);line-height:1.05;letter-spacing:-.01em;margin:26px 0 20px;max-width:12ch}
+.hero h1 em{font-style:italic;color:var(--brass)}
+.hero p.lede{font-size:clamp(16px,2.4vw,19px);color:var(--muted-d);max-width:52ch;font-weight:300}
+.hero-areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.hero-areas a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border:1px solid rgba(247,243,234,.28);border-radius:999px;font-size:13.5px;letter-spacing:.05em;color:var(--ivory2);transition:.25s}
+.hero-areas a:hover{border-color:var(--brass);color:var(--brass);transform:translateY(-1px)}
+/* arched skyline panel */
+.hero-visual{position:relative;max-width:520px;width:100%;min-width:0;margin-inline:auto}
+.hero-visual::before{content:"";position:absolute;inset:0;transform:translate(16px,16px);border:1px solid rgba(198,161,91,.4);border-radius:280px 280px 22px 22px;pointer-events:none}
+[dir="rtl"] .hero-visual::before{transform:translate(-16px,16px)}
+.arch{position:relative;border-radius:280px 280px 22px 22px;overflow:hidden;border:1px solid rgba(198,161,91,.65);box-shadow:0 44px 90px -32px rgba(0,0,0,.75);aspect-ratio:5/6;background:#241f16}
+.arch svg{width:100%;height:100%}
+.arch::after{content:"";position:absolute;inset:12px;border:1px solid rgba(247,243,234,.22);border-radius:268px 268px 16px 16px;pointer-events:none}
+.hero-chip{position:absolute;z-index:2;top:22%;inset-inline-end:20px;background:rgba(20,19,16,.72);backdrop-filter:blur(8px);color:#e8d5ae;border:1px solid rgba(198,161,91,.55);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding:8px 13px;border-radius:999px}
+.hero-card{position:absolute;z-index:3;bottom:-64px;inset-inline-start:16px;width:min(302px,calc(100% - 32px));display:block;background:rgba(251,248,241,.94);backdrop-filter:blur(14px);color:var(--ink);border:1px solid rgba(198,161,91,.55);border-radius:18px;padding:17px 19px 15px;box-shadow:0 30px 60px -22px rgba(0,0,0,.65);transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.hero-card:hover{transform:translateY(-4px);box-shadow:0 38px 70px -22px rgba(0,0,0,.7)}
+.hero-card .hc-tag{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass2);font-weight:700;margin-bottom:5px}
+.hero-card .hc-title{display:block;font-family:var(--serif);font-weight:500;font-size:23px;line-height:1.15}
+.hero-card .hc-specs{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
+.hero-card .hc-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:13px;padding-top:13px;border-top:1px solid var(--line)}
+.hero-card .hc-price{font-family:var(--serif);font-size:21px;color:var(--ink)}
+.hero-card .hc-arrow{flex:none;width:44px;height:44px;border-radius:50%;background:var(--brass);color:var(--ink);display:grid;place-items:center;font-size:19px;line-height:1}
+[dir="rtl"] .hero-card .hc-arrow{transform:scaleX(-1)}
+@media(min-width:960px){
+  .hero-in{grid-template-columns:1.04fr .86fr;align-items:center;gap:58px;padding:62px 0 92px}
+  .hero-visual{max-width:492px}
+  .arch{aspect-ratio:4/5}
+  .hero-card{inset-inline-start:-40px;bottom:36px}
+}
+@media (prefers-reduced-motion:reduce){.hero-card,.hero-areas a{transition:none}}
+.search{position:relative;z-index:3;margin:-34px auto 0;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px;display:grid;gap:12px}
+.search label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px;font-weight:600}
+.search select{width:100%;min-height:50px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px 14px;font-size:15px;color:var(--ink);appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23a9823f' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+[dir="rtl"] .search select{background-position:left 16px center}
+.search select:focus{outline:2px solid var(--brass);outline-offset:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 28px;border-radius:999px;background:var(--ink);color:var(--ivory);font-weight:600;font-size:15px;border:1px solid var(--ink);cursor:pointer;transition:.25s;text-align:center}
+.btn:hover{background:var(--brass2);border-color:var(--brass2);color:#fff}
+.btn.brass{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+.btn.brass:hover{background:var(--ivory);border-color:var(--ivory)}
+.btn.ghost{background:transparent;color:var(--ivory);border-color:rgba(247,243,234,.4)}
+.btn.ghost:hover{border-color:var(--brass);color:var(--brass)}
+.search .btn{width:100%;align-self:end}
+@media(min-width:860px){.search{grid-template-columns:1.2fr 1fr 1fr auto;padding:22px}.search .btn{width:auto}}
+
+/* ---------- stats ---------- */
+.stats{padding:52px 0 8px}
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:26px 18px;text-align:center}
+.stat+.stat{border-inline-start:1px solid var(--line)}
+.stat:nth-child(3){border-inline-start:none}
+.stat b{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5vw,44px);display:block;color:var(--ink)}
+.stat b span{color:var(--brass2)}
+.stat small{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.stats-note{text-align:center;font-size:12px;color:var(--muted);padding:12px 0 0}
+@media(min-width:860px){.stats-grid{grid-template-columns:repeat(4,1fr)}.stat:nth-child(3){border-inline-start:1px solid var(--line)}}
+
+/* ---------- sections ---------- */
+section{padding:76px 0}
+.eyebrow{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass2);font-weight:600;display:flex;align-items:center;gap:14px}
+.eyebrow::after{content:"";height:1px;width:52px;background:var(--brass)}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(32px,5.4vw,52px);line-height:1.12;margin:16px 0 14px;max-width:20ch}
+h2 em{font-style:italic;color:var(--brass2)}
+.sub{color:var(--muted);max-width:62ch;font-size:16.5px;font-weight:300}
+.head{display:grid;gap:6px;margin-bottom:42px}
+
+/* listings */
+#listings{background:linear-gradient(180deg,var(--paper),#f3ecdd)}
+.count{font-size:13.5px;color:var(--muted);margin-top:6px}
+.count b{color:var(--brass2)}
+.grid{display:grid;gap:24px}
+@media(min-width:680px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.card[hidden]{display:none}
+.scene{aspect-ratio:16/10;position:relative}
+.scene svg{width:100%;height:100%}
+.tag{position:absolute;top:14px;inset-inline-start:14px;background:rgba(20,19,16,.85);color:#e8d5ae;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.card-body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.area{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass2);font-weight:600}
+.card h3{font-family:var(--serif);font-weight:500;font-size:23px;line-height:1.2}
+.card p{font-size:14.5px;color:var(--muted);font-weight:300;flex:1}
+.specs{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--ink3);padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.specs span{display:inline-flex;gap:7px;align-items:center}
+.specs svg{width:16px;height:16px;stroke:var(--brass2);flex:none}
+.price-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:8px;flex-wrap:wrap}
+.price{font-family:var(--serif);font-size:21px}
+.price small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.wa{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;background:#1faa55;color:#fff;font-weight:600;font-size:13.5px;transition:.25s}
+.wa:hover{background:#178a44;transform:translateY(-1px)}
+.wa svg{width:17px;height:17px;fill:#fff;flex:none}
+.empty{display:none;text-align:center;padding:56px 20px;border:1px dashed var(--brass);border-radius:var(--r);color:var(--muted);background:rgba(255,255,255,.6)}
+.empty.show{display:block}
+.empty b{font-family:var(--serif);font-size:24px;color:var(--ink);display:block;margin-bottom:8px;font-weight:500}
+
+/* areas */
+.areas-grid{display:grid;gap:18px}
+@media(min-width:680px){.areas-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.areas-grid{grid-template-columns:repeat(4,1fr)}}
+.area-card{border-radius:var(--r);overflow:hidden;position:relative;min-height:300px;display:flex;align-items:flex-end;color:var(--ivory);transition:transform .35s}
+.area-card:hover{transform:translateY(-6px)}
+.area-card svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.area-in{position:relative;padding:24px;background:linear-gradient(180deg,transparent,rgba(16,15,12,.88) 62%);width:100%}
+.area-in h3{font-family:var(--serif);font-weight:500;font-size:24px;margin-bottom:5px}
+.area-in p{font-size:13.5px;color:#ddd4c0;font-weight:300}
+.area-in .from{margin-top:12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#e8d5ae}
+
+/* services + process (dark) */
+.dark{background:var(--ink);color:var(--ivory)}
+.dark .sub{color:var(--muted-d)}
+.dark h2 em{color:var(--brass)}
+.svc-grid{display:grid;gap:1px;background:var(--line-d);border:1px solid var(--line-d);border-radius:var(--r);overflow:hidden}
+@media(min-width:680px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.svc-grid{grid-template-columns:repeat(4,1fr)}}
+.svc{background:var(--ink2);padding:34px 28px;transition:background .3s}
+.svc:hover{background:var(--ink3)}
+.svc .num{font-family:var(--serif);font-style:italic;color:var(--brass);font-size:19px}
+.svc h3{font-family:var(--serif);font-weight:500;font-size:23px;margin:16px 0 10px}
+.svc p{font-size:14.5px;color:var(--muted-d);font-weight:300}
+.steps{display:grid;gap:34px;margin-top:8px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr);gap:26px}}
+.step{border-top:1px solid rgba(198,161,91,.45);padding-top:22px}
+.step b{font-family:var(--serif);font-weight:300;font-size:46px;color:transparent;-webkit-text-stroke:1px var(--brass);display:block;line-height:1}
+.step h3{font-family:var(--serif);font-weight:500;font-size:21px;margin:14px 0 8px}
+.step p{font-size:14.5px;color:var(--muted);font-weight:300}
+
+/* calculator */
+.calc{display:grid;gap:34px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px 24px;box-shadow:0 30px 70px -40px rgba(20,19,16,.35)}
+@media(min-width:900px){.calc{grid-template-columns:1.25fr 1fr;padding:44px}}
+.field{margin-bottom:22px}
+.field label{display:flex;justify-content:space-between;gap:14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:10px}
+.field label output{color:var(--ink);letter-spacing:0;text-transform:none;font-size:15px}
+.field input[type=range]{width:100%;min-height:44px;accent-color:var(--brass2);cursor:pointer}
+.result{background:var(--ink);color:var(--ivory);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.result small{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-d)}
+.result .monthly{font-family:var(--serif);font-size:clamp(38px,6vw,54px);line-height:1.1;color:var(--brass)}
+.result .rows{margin-top:18px;border-top:1px solid var(--line-d);padding-top:16px;display:grid;gap:9px;font-size:14px;color:var(--muted-d)}
+.result .rows div{display:flex;justify-content:space-between;gap:16px}
+.result .rows b{color:var(--ivory);font-weight:500}
+.calc-note{font-size:12.5px;color:var(--muted);margin-top:16px}
+
+/* faq */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;font-family:var(--serif);font-size:20px;font-weight:500;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);color:var(--brass2);font-size:26px;font-weight:300;flex:none;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 4px 26px;color:var(--muted);font-weight:300;max-width:68ch}
+
+/* cta + footer */
+.cta{background:radial-gradient(800px 400px at 50% -20%,#3a3222,transparent 60%),var(--ink);color:var(--ivory);text-align:center}
+.cta h2{margin-inline:auto}
+.cta .sub{margin:0 auto 34px;color:var(--muted-d)}
+.cta-btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.cta .demo-num{margin-top:20px;font-size:13px;color:var(--muted-d)}
+footer{background:#100f0d;color:var(--muted-d);padding:56px 0 34px;border-top:1px solid var(--line-d)}
+.foot{display:grid;gap:34px}
+@media(min-width:860px){.foot{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);margin-bottom:16px;font-weight:600}
+footer p,footer li{font-size:14px;font-weight:300}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a{padding:4px 0;display:inline-block}
+footer a:hover{color:var(--brass)}
+.foot-brand b{font-family:var(--serif);font-size:26px;letter-spacing:.14em;color:var(--ivory);font-weight:500}
+.legal{margin-top:44px;padding-top:24px;border-top:1px solid var(--line-d);display:grid;gap:10px;font-size:12.5px}
+.legal a{color:#e8d5ae;text-decoration:underline;text-underline-offset:3px}
+.float-wa{position:fixed;bottom:20px;inset-inline-end:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1faa55;display:grid;place-items:center;box-shadow:0 14px 34px -10px rgba(0,0,0,.5);transition:.25s}
+.float-wa:hover{transform:translateY(-3px) scale(1.04)}
+.float-wa svg{width:29px;height:29px;fill:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="LAYAN Estates">
+      <span class="mark" aria-hidden="true">L</span>
+      <span><b>LAYAN</b><small data-i18n="brandSub">Estates · Dubai</small></span>
+    </a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="#listings" data-i18n="navListings">Listings</a>
+      <a href="#areas" data-i18n="navAreas">Areas</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#calculator" data-i18n="navCalc">Mortgage</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
+    </nav>
+    <button class="langbtn" id="langToggle" type="button" aria-label="Switch language">العربية</button>
+    <a class="navcta" href="#contact" data-i18n="navCta">Book a viewing</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="badge"><i></i><span data-i18n="badge">Demo concept · Fictional brand</span></span>
+      <h1><span data-i18n="heroA">Dubai homes,</span> <em data-i18n="heroB">chosen quietly,</em> <span data-i18n="heroC">lived beautifully.</span></h1>
+      <p class="lede" data-i18n="lede">LAYAN Estates is a concept brokerage for buyers who want fewer, better options — villas on the Palm, penthouses above Downtown, and apartments where the marina meets the morning light.</p>
+      <div class="hero-areas">
+        <a href="#areas" data-i18n="optPalm">Palm Jumeirah</a>
+        <a href="#areas" data-i18n="optDowntown">Downtown Dubai</a>
+        <a href="#areas" data-i18n="optMarina">Dubai Marina</a>
+        <a href="#areas" data-i18n="optEmirates">Emirates Hills</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="arch">
+          <svg viewBox="0 0 600 750" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated Dubai skyline at dusk with a spired tower, sail-shaped tower, frame tower and marina towers reflected in the water">
+            <defs>
+              <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a30"/><stop offset=".36" stop-color="#3d2f4a"/><stop offset=".66" stop-color="#8a4f3d"/><stop offset=".87" stop-color="#d98e54"/><stop offset="1" stop-color="#eebd85"/></linearGradient>
+              <radialGradient id="hSun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6dc"/><stop offset=".62" stop-color="#f6cf8f"/><stop offset="1" stop-color="#eda95e"/></radialGradient>
+              <linearGradient id="hSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#96603a"/><stop offset=".28" stop-color="#453c46"/><stop offset="1" stop-color="#10222a"/></linearGradient>
+              <linearGradient id="hTower" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12101c"/><stop offset=".48" stop-color="#403550"/><stop offset="1" stop-color="#16131f"/></linearGradient>
+              <linearGradient id="hSail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22334c"/><stop offset=".55" stop-color="#96695a"/><stop offset="1" stop-color="#1b2739"/></linearGradient>
+              <linearGradient id="hShade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></linearGradient>
+              <radialGradient id="hVig" cx=".5" cy=".42" r=".85"><stop offset=".58" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient>
+              <pattern id="hWin" width="17" height="23" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="5" height="7" rx="1" fill="#ffd98f"/></pattern>
+              <pattern id="hWin2" width="24" height="30" patternUnits="userSpaceOnUse" patternTransform="translate(8 12)"><rect x="4" y="5" width="5" height="7" rx="1" fill="#f7e3b0"/></pattern>
+              <clipPath id="hBurjClip"><path d="M268 588 L278 470 L286 470 L292 360 L298 360 L303 250 L308 250 L312 160 L317 92 L320 54 L323 92 L328 160 L332 250 L337 250 L342 360 L348 360 L354 470 L362 470 L372 588 Z"/></clipPath>
+              <clipPath id="hSailClip"><path d="M452 588 C458 470 478 330 530 222 C522 350 526 470 540 588 Z"/></clipPath>
+              <clipPath id="hTwistClip"><path d="M366 588 L372 332 Q396 312 420 332 L426 588 Z"/></clipPath>
+            </defs>
+            <rect width="600" height="592" fill="url(#hSky)"/>
+            <g fill="#f7f3ea"><circle cx="70" cy="70" r="1.8" opacity=".8"/><circle cx="150" cy="44" r="1.4" opacity=".6"/><circle cx="238" cy="96" r="1.6" opacity=".7"/><circle cx="420" cy="58" r="1.8" opacity=".8"/><circle cx="505" cy="104" r="1.4" opacity=".6"/><circle cx="552" cy="52" r="1.7" opacity=".75"/><circle cx="330" cy="40" r="1.3" opacity=".55"/><circle cx="96" cy="150" r="1.3" opacity=".5"/><circle cx="468" cy="158" r="1.3" opacity=".45"/></g>
+            <g fill="#f2c9a0"><ellipse cx="150" cy="196" rx="150" ry="17" opacity=".13"/><ellipse cx="452" cy="150" rx="170" ry="15" opacity=".11"/><ellipse cx="300" cy="262" rx="210" ry="19" opacity=".1"/></g>
+            <g fill="#241d33"><ellipse cx="96" cy="122" rx="130" ry="15" opacity=".34"/><ellipse cx="508" cy="196" rx="140" ry="14" opacity=".3"/></g>
+            <circle cx="408" cy="398" r="148" fill="#f0b46b" opacity=".09"/>
+            <circle cx="408" cy="398" r="104" fill="#f0b46b" opacity=".17"/>
+            <circle cx="408" cy="398" r="58" fill="url(#hSun)"/>
+            <!-- distant skyline -->
+            <g fill="#503a52" opacity=".78">
+              <rect x="-8" y="452" width="42" height="140"/><rect x="40" y="408" width="30" height="184"/><rect x="196" y="430" width="34" height="162"/>
+              <rect x="356" y="444" width="30" height="148"/><rect x="426" y="420" width="36" height="172"/><rect x="548" y="448" width="58" height="144"/>
+            </g>
+            <g fill="#ffd98f" opacity=".55"><rect x="50" y="438" width="4" height="6"/><rect x="58" y="472" width="4" height="6"/><rect x="208" y="462" width="4" height="6"/><rect x="440" y="452" width="4" height="6"/><rect x="566" y="480" width="4" height="6"/><rect x="582" y="512" width="4" height="6"/></g>
+            <!-- left marina towers -->
+            <g><rect x="-6" y="362" width="54" height="230" fill="#2c2438"/><rect x="-6" y="362" width="54" height="230" fill="url(#hWin)" opacity=".5"/><rect x="-6" y="362" width="54" height="230" fill="url(#hShade)"/>
+            <rect x="44" y="298" width="42" height="294" fill="#241f30"/><rect x="44" y="298" width="42" height="294" fill="url(#hWin2)" opacity=".62"/><rect x="44" y="298" width="42" height="294" fill="url(#hShade)"/></g>
+            <!-- frame tower -->
+            <g>
+              <rect x="132" y="404" width="22" height="188" fill="#3a2c44" opacity=".85"/>
+              <path d="M84 592 V232 H200 V592 H172 V266 H112 V592 Z" fill="#211c2a"/>
+              <path d="M84 592 V232 H200 V592 H172 V266 H112 V592 Z" fill="url(#hWin2)" opacity=".34"/>
+              <rect x="112" y="266" width="60" height="326" fill="none" stroke="#c6a15b" stroke-width="2" opacity=".55"/>
+              <path d="M84 232 H200" stroke="#e8c987" stroke-width="2.4" opacity=".8"/>
+              <g fill="#ffd98f"><circle cx="98" cy="224" r="3"/><circle cx="126" cy="224" r="3"/><circle cx="154" cy="224" r="3"/><circle cx="182" cy="224" r="3"/></g>
+            </g>
+            <!-- mid towers -->
+            <g><rect x="206" y="382" width="44" height="210" fill="#332a42"/><rect x="206" y="382" width="44" height="210" fill="url(#hWin)" opacity=".58"/><rect x="206" y="382" width="44" height="210" fill="url(#hShade)"/>
+            <rect x="244" y="326" width="30" height="266" fill="#2a2338"/><rect x="244" y="326" width="30" height="266" fill="url(#hWin2)" opacity=".6"/><rect x="244" y="326" width="30" height="266" fill="url(#hShade)"/></g>
+            <!-- right edge tower -->
+            <g><rect x="534" y="398" width="72" height="194" fill="#241f30"/><rect x="534" y="398" width="72" height="194" fill="url(#hWin)" opacity=".55"/><rect x="534" y="398" width="72" height="194" fill="url(#hShade)"/></g>
+            <!-- twisted marina tower -->
+            <g>
+              <path d="M366 588 L372 332 Q396 312 420 332 L426 588 Z" fill="#2a2438"/>
+              <g clip-path="url(#hTwistClip)"><rect x="362" y="312" width="68" height="280" fill="url(#hWin)" opacity=".6"/>
+              <path d="M356 380 L436 330 M356 452 L436 402 M356 524 L436 474 M436 380 L356 330 M436 452 L356 402 M436 524 L356 474" stroke="#c6a15b" stroke-width="1.6" opacity=".34"/>
+              <rect x="362" y="312" width="68" height="280" fill="url(#hShade)"/></g>
+            </g>
+            <!-- Burj-style spire -->
+            <g>
+              <path d="M268 588 L278 470 L286 470 L292 360 L298 360 L303 250 L308 250 L312 160 L317 92 L320 54 L323 92 L328 160 L332 250 L337 250 L342 360 L348 360 L354 470 L362 470 L372 588 Z" fill="url(#hTower)"/>
+              <g clip-path="url(#hBurjClip)"><rect x="264" y="54" width="112" height="538" fill="url(#hWin2)" opacity=".66"/>
+              <path d="M264 470 H376 M264 360 H376 M264 250 H376 M264 160 H376" stroke="#e8c987" stroke-width="1.6" opacity=".4"/>
+              <rect x="300" y="300" width="26" height="64" fill="#16131f" opacity=".55"/><rect x="322" y="452" width="24" height="72" fill="#16131f" opacity=".5"/></g>
+              <path d="M323 92 L328 160 L332 250 L342 360 L354 470 L372 588" fill="none" stroke="#e8c987" stroke-width="1.8" opacity=".55"/>
+              <circle cx="320" cy="50" r="9" fill="#c6a15b" opacity=".28"/><circle cx="320" cy="50" r="3.6" fill="#ffd98f"/>
+            </g>
+            <!-- sail tower -->
+            <g>
+              <path d="M452 588 C458 470 478 330 530 222 C522 350 526 470 540 588 Z" fill="url(#hSail)"/>
+              <g clip-path="url(#hSailClip)">
+                <path d="M440 272 H552 M440 318 H552 M440 364 H552 M440 410 H552 M440 456 H552 M440 502 H552 M440 548 H552" stroke="#f7f3ea" stroke-width="2" opacity=".26"/>
+                <path d="M530 222 C500 340 488 470 492 588 M530 222 C514 350 510 470 514 588" fill="none" stroke="#f7f3ea" stroke-width="1.6" opacity=".2"/>
+                <rect x="446" y="300" width="104" height="292" fill="url(#hWin2)" opacity=".3"/>
+              </g>
+              <path d="M530 222 C522 350 526 470 540 588" fill="none" stroke="#e8c987" stroke-width="2.4" opacity=".85"/>
+              <ellipse cx="497" cy="300" rx="19" ry="5.5" fill="#1b2739" stroke="#c6a15b" stroke-width="1.4" opacity=".95"/>
+              <path d="M497 306 L503 330" stroke="#1b2739" stroke-width="4"/>
+            </g>
+            <!-- promenade -->
+            <rect y="572" width="600" height="22" fill="#0d0f14"/>
+            <path d="M0 576 H600" stroke="#c6a15b" stroke-width="1.4" opacity=".4"/>
+            <g fill="#ffd98f"><circle cx="52" cy="566" r="8" opacity=".16"/><circle cx="52" cy="566" r="3"/><circle cx="152" cy="566" r="8" opacity=".16"/><circle cx="152" cy="566" r="3"/><circle cx="252" cy="566" r="8" opacity=".16"/><circle cx="252" cy="566" r="3"/><circle cx="352" cy="566" r="8" opacity=".16"/><circle cx="352" cy="566" r="3"/><circle cx="452" cy="566" r="8" opacity=".16"/><circle cx="452" cy="566" r="3"/><circle cx="552" cy="566" r="8" opacity=".16"/><circle cx="552" cy="566" r="3"/></g>
+            <!-- water + reflections -->
+            <rect y="594" width="600" height="156" fill="url(#hSea)"/>
+            <g stroke-linecap="round">
+              <g stroke="#f6cf8f"><path d="M362 608h92" stroke-width="4" opacity=".75"/><path d="M376 626h64" stroke-width="3.4" opacity=".6"/><path d="M356 646h104" stroke-width="3" opacity=".45"/><path d="M384 668h52" stroke-width="2.6" opacity=".4"/><path d="M368 692h76" stroke-width="2.4" opacity=".3"/><path d="M392 716h40" stroke-width="2.2" opacity=".26"/></g>
+              <g stroke="#e8c987"><path d="M286 610h66M294 630h50M284 654h72M298 680h44M290 706h58M302 730h36" stroke-width="2.6" opacity=".42"/>
+              <path d="M96 612h88M110 634h60M92 660h96M118 688h52M104 714h74" stroke-width="2.4" opacity=".34"/>
+              <path d="M452 614h82M466 636h56M448 662h88M472 690h48M458 716h68" stroke-width="2.4" opacity=".36"/></g>
+              <g stroke="#f7f3ea"><path d="M28 622h64M196 618h58M520 630h56M36 676h84M214 700h66M508 700h62M150 730h92M420 734h84" stroke-width="2" opacity=".22"/></g>
+            </g>
+            <!-- dhow -->
+            <g transform="translate(288,4)">
+              <path d="M196 636 L196 694 L248 694 Z" fill="#fbf4e4" opacity=".94"/>
+              <path d="M190 648 L190 694 L156 694 Z" fill="#e8d5ae" opacity=".9"/>
+              <path d="M196 632 V700" stroke="#141310" stroke-width="4"/>
+              <path d="M140 700 L262 700 L240 718 L166 718 Z" fill="#0d0f14"/>
+              <path d="M168 730h72" stroke="#f7f3ea" stroke-width="2.2" opacity=".3" stroke-linecap="round"/>
+            </g>
+            <!-- palm silhouettes -->
+            <g fill="none" stroke="#0a100e" stroke-linecap="round">
+              <path d="M30 752 C38 676 52 612 78 556" stroke-width="14"/>
+              <g stroke-width="7.5"><path d="M78 556 C46 522 16 514 -14 528"/><path d="M78 556 C62 516 40 496 8 490"/><path d="M78 556 C84 514 102 492 132 482"/><path d="M78 556 C110 528 142 522 172 536"/><path d="M78 556 C52 534 24 534 0 548"/></g>
+              <path d="M578 752 C572 690 560 642 540 602" stroke-width="11"/>
+              <g stroke-width="6.5"><path d="M540 602 C514 576 488 570 462 582"/><path d="M540 602 C532 570 516 552 490 546"/><path d="M540 602 C550 570 566 554 592 548"/><path d="M540 602 C564 584 590 582 614 594"/></g>
+            </g>
+            <g fill="none" stroke="#141a30" stroke-width="2.4" stroke-linecap="round" opacity=".65"><path d="M176 168 q9 -8 18 0 q9 -8 18 0"/><path d="M226 196 q7 -6 14 0 q7 -6 14 0"/></g>
+            <rect width="600" height="750" fill="url(#hVig)"/>
+          </svg>
+      </div>
+      <span class="hero-chip" data-i18n="tagBeach">Private beach</span>
+      <a class="hero-card" href="#listings" aria-label="The Frond House, Palm Jumeirah — view listing">
+        <span class="hc-tag" data-i18n="heroCardTag">Featured · Demo listing</span>
+        <span class="hc-title" data-i18n="heroCardTitle">The Frond House</span>
+        <span class="hc-specs"><span data-i18n="heroCardArea">Palm Jumeirah · Frond villa</span><br><span data-i18n="heroCardSpecs">5 bed · 6 bath · 7,200 sq ft</span></span>
+        <span class="hc-row"><span class="hc-price" data-i18n="heroCardPrice">AED 38.5M</span><span class="hc-arrow" aria-hidden="true">&#8594;</span></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- SEARCH -->
+<div class="wrap">
+  <form class="search" id="searchForm" aria-label="Property search">
+    <div>
+      <label for="fArea" data-i18n="searchArea">Area</label>
+      <select id="fArea">
+        <option value="all" data-i18n="optAllAreas">All areas</option>
+        <option value="palm" data-i18n="optPalm">Palm Jumeirah</option>
+        <option value="downtown" data-i18n="optDowntown">Downtown Dubai</option>
+        <option value="marina" data-i18n="optMarina">Dubai Marina</option>
+        <option value="emirates" data-i18n="optEmirates">Emirates Hills</option>
+        <option value="businessbay" data-i18n="optBay">Business Bay</option>
+        <option value="jumeirahbay" data-i18n="optJBay">Jumeirah Bay Island</option>
+      </select>
+    </div>
+    <div>
+      <label for="fType" data-i18n="searchType">Property type</label>
+      <select id="fType">
+        <option value="all" data-i18n="optAllTypes">All types</option>
+        <option value="villa" data-i18n="optVilla">Villa</option>
+        <option value="penthouse" data-i18n="optPent">Penthouse</option>
+        <option value="apartment" data-i18n="optApt">Apartment</option>
+        <option value="plot" data-i18n="optPlot">Plot / villa plot</option>
+      </select>
+    </div>
+    <div>
+      <label for="fBudget" data-i18n="searchBudget">Maximum budget</label>
+      <select id="fBudget">
+        <option value="0" data-i18n="optAnyBudget">Any budget</option>
+        <option value="3000000">AED 3,000,000</option>
+        <option value="6000000">AED 6,000,000</option>
+        <option value="15000000">AED 15,000,000</option>
+        <option value="40000000">AED 40,000,000</option>
+      </select>
+    </div>
+    <button class="btn brass" type="submit" data-i18n="searchBtn">Search homes</button>
+  </form>
+</div>
+
+<!-- STATS -->
+<div class="wrap stats reveal">
+  <div class="stats-grid">
+    <div class="stat"><b>120<span>+</span></b><small data-i18n="stat1">Curated listings</small></div>
+    <div class="stat"><b>14</b><small data-i18n="stat2">Prime districts covered</small></div>
+    <div class="stat"><b>48<span>h</span></b><small data-i18n="stat3">Private viewing window</small></div>
+    <div class="stat"><b>2</b><small data-i18n="stat4">Languages, English &amp; Arabic</small></div>
+  </div>
+  <p class="stats-note" data-i18n="statsNote">Concept figures shown for design demonstration only — this is a fictional demo brand, not a live brokerage.</p>
+</div>
+
+<!-- LISTINGS -->
+<section id="listings">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow" data-i18n="listEyebrow">Featured collection</p>
+      <h2><span data-i18n="listH2a">Six homes worth</span> <em data-i18n="listH2b">your afternoon.</em></h2>
+      <p class="sub" data-i18n="listSub">A short, deliberate shortlist. Every enquiry opens WhatsApp with the property already written for you — no forms, no waiting rooms.</p>
+      <p class="count"><b id="resultCount">6</b> <span data-i18n="countLabel">homes match your search</span></p>
+    </div>
+
+    <div class="grid" id="listingGrid">
+      <!-- 1 Palm villa -->
+      <article class="card reveal" data-area="palm" data-type="villa" data-price="38500000">
+        <div class="scene">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a Palm Jumeirah beach villa at sunset">
+            <defs><linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2d8a7"/><stop offset=".6" stop-color="#e0a56b"/><stop offset="1" stop-color="#b96f43"/></linearGradient>
+            <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb3a8"/><stop offset="1" stop-color="#2e6b62"/></linearGradient></defs>
+            <rect width="640" height="400" fill="url(#s1)"/><circle cx="500" cy="96" r="46" fill="#fff3d6"/>
+            <rect y="292" width="640" height="108" fill="url(#w1)"/>
+            <path d="M0 292 Q160 278 320 292 T640 292 V400 H0Z" fill="#f4e3c2"/>
+            <g><rect x="150" y="196" width="340" height="100" fill="#fbf4e4"/><rect x="130" y="182" width="380" height="18" fill="#3c3428"/>
+            <rect x="186" y="222" width="70" height="74" fill="#33565e"/><rect x="282" y="222" width="76" height="74" fill="#33565e"/><rect x="384" y="222" width="70" height="74" fill="#33565e"/>
+            <rect x="150" y="196" width="340" height="8" fill="#c6a15b"/></g>
+            <g stroke="#2e5b45" stroke-width="7" fill="none" stroke-linecap="round"><path d="M96 300 C92 250 88 220 74 192"/><path d="M74 192 C48 172 30 172 14 184M74 192 C70 162 56 148 38 142M74 192 C88 164 106 154 126 156M74 192 C98 178 118 180 132 192"/></g>
+            <g stroke="#2e5b45" stroke-width="7" fill="none" stroke-linecap="round"><path d="M552 302 C556 254 562 226 576 200"/><path d="M576 200 C552 180 534 180 518 192M576 200 C572 172 558 158 540 152M576 200 C590 174 608 164 626 168"/></g>
+            <path d="M60 348h150M300 366h190M90 380h110" stroke="#fff" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+          </svg>
+          <span class="tag" data-i18n="tagBeach">Private beach</span>
+        </div>
+        <div class="card-body">
+          <p class="area" data-i18n="p1area">Palm Jumeirah · Frond villa</p>
+          <h3 data-i18n="p1title">The Frond House</h3>
+          <p data-i18n="p1desc">A garden villa on a quiet frond with its own stretch of sand, a shaded majlis terrace and sunset views across the Gulf.</p>
+          <div class="specs">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M5 10V6h14v4"/></svg><span data-i18n="p1beds">5 beds</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 12h16v2a5 5 0 01-5 5H9a5 5 0 01-5-5v-2zM6 12V5a2 2 0 014 0"/></svg><span data-i18n="p1baths">6 baths</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="4" width="16" height="16"/><path d="M4 9h5V4M20 15h-5v5"/></svg>7,200 sq ft</span>
+          </div>
+          <div class="price-row">
+            <p class="price"><small data-i18n="asking">Asking price</small>AED 38,500,000</p>
+            <a class="wa" target="_blank" rel="noopener" data-wa="The Frond House, Palm Jumeirah (AED 38,500,000)" href="https://wa.me/971500000000?text=Hello%20LAYAN%20Estates%2C%20I%20would%20like%20details%20about%20The%20Frond%20House%2C%20Palm%20Jumeirah."><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg><span data-i18n="enquire">Enquire</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 Downtown penthouse -->
+      <article class="card reveal" data-area="downtown" data-type="penthouse" data-price="24900000">
+        <div class="scene">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a Downtown Dubai penthouse tower at night">
+            <defs><linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a2e"/><stop offset=".7" stop-color="#2c3350"/><stop offset="1" stop-color="#4a4360"/></linearGradient></defs>
+            <rect width="640" height="400" fill="url(#s2)"/><circle cx="96" cy="70" r="30" fill="#f4ecd8"/><circle cx="84" cy="62" r="26" fill="#1b2138"/>
+            <g fill="#0f1220"><rect x="20" y="210" width="70" height="190"/><rect x="470" y="180" width="62" height="220"/><rect x="545" y="235" width="76" height="165"/></g>
+            <path d="M292 400 L306 150 L316 70 L322 26 L328 70 L338 150 L352 400Z" fill="#1d2338"/>
+            <rect x="320.6" y="8" width="2.8" height="24" fill="#c6a15b"/>
+            <g fill="#f0cd8a"><rect x="314" y="120" width="6" height="8"/><rect x="326" y="150" width="6" height="8"/><rect x="312" y="190" width="6" height="8"/><rect x="328" y="220" width="6" height="8"/><rect x="316" y="262" width="6" height="8"/><rect x="40" y="240" width="7" height="9"/><rect x="62" y="282" width="7" height="9"/><rect x="492" y="216" width="7" height="9"/><rect x="512" y="262" width="7" height="9"/><rect x="568" y="268" width="7" height="9"/></g>
+            <ellipse cx="322" cy="392" rx="240" ry="16" fill="#0a0d18"/>
+            <path d="M120 384h120M380 388h140" stroke="#c6a15b" stroke-width="2" opacity=".5" stroke-linecap="round"/>
+          </svg>
+          <span class="tag" data-i18n="tagPent">Full-floor penthouse</span>
+        </div>
+        <div class="card-body">
+          <p class="area" data-i18n="p2area">Downtown Dubai · Penthouse</p>
+          <h3 data-i18n="p2title">Boulevard Crown Residence</h3>
+          <p data-i18n="p2desc">A full-floor home above the boulevard with fountain views, a private lift lobby and a wraparound terrace for the evening show.</p>
+          <div class="specs">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M5 10V6h14v4"/></svg><span data-i18n="p2beds">4 beds</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 12h16v2a5 5 0 01-5 5H9a5 5 0 01-5-5v-2zM6 12V5a2 2 0 014 0"/></svg><span data-i18n="p2baths">5 baths</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="4" width="16" height="16"/><path d="M4 9h5V4M20 15h-5v5"/></svg>5,480 sq ft</span>
+          </div>
+          <div class="price-row">
+            <p class="price"><small data-i18n="asking">Asking price</small>AED 24,900,000</p>
+            <a class="wa" target="_blank" rel="noopener" data-wa="Boulevard Crown Residence, Downtown Dubai (AED 24,900,000)" href="https://wa.me/971500000000?text=Hello%20LAYAN%20Estates%2C%20I%20would%20like%20details%20about%20Boulevard%20Crown%20Residence%2C%20Downtown%20Dubai."><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg><span data-i18n="enquire">Enquire</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 Marina apartment -->
+      <article class="card reveal" data-area="marina" data-type="apartment" data-price="2950000">
+        <div class="scene">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of Dubai Marina towers and yachts">
+            <defs><linearGradient id="s3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0e4"/><stop offset="1" stop-color="#e9f2ec"/></linearGradient>
+            <linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d8b96"/><stop offset="1" stop-color="#1d5a66"/></linearGradient></defs>
+            <rect width="640" height="400" fill="url(#s3)"/><circle cx="540" cy="66" r="34" fill="#fff6da"/>
+            <g><rect x="70" y="96" width="74" height="204" fill="#e8e2d2"/><rect x="162" y="60" width="86" height="240" fill="#f4efe0"/><rect x="266" y="118" width="66" height="182" fill="#ddd3ba"/><rect x="352" y="80" width="80" height="220" fill="#efe8d6"/><rect x="450" y="140" width="60" height="160" fill="#e2d8c2"/></g>
+            <g fill="#5d7d84" opacity=".75"><path d="M84 120h46M84 150h46M84 180h46M84 210h46M178 92h54M178 124h54M178 156h54M178 188h54M178 220h54M368 112h48M368 144h48M368 176h48M368 208h48"/></g>
+            <g stroke="#f4efe0" stroke-width="5"><path d="M84 120h46M84 150h46M84 180h46M84 210h46M178 92h54M178 124h54M178 156h54M178 188h54M178 220h54M368 112h48M368 144h48M368 176h48M368 208h48"/></g>
+            <rect y="300" width="640" height="100" fill="url(#w3)"/>
+            <g><path d="M150 336 L300 336 L272 360 L182 360Z" fill="#fbf8f1"/><rect x="196" y="316" width="66" height="20" rx="6" fill="#fbf8f1"/><rect x="206" y="322" width="46" height="8" fill="#33565e"/>
+            <path d="M400 352 L512 352 L490 372 L424 372Z" fill="#e9e1cd"/><rect x="434" y="336" width="44" height="16" rx="5" fill="#e9e1cd"/></g>
+            <path d="M40 326h70M330 382h120M60 378h90" stroke="#fff" stroke-width="3" opacity=".5" stroke-linecap="round"/>
+          </svg>
+          <span class="tag" data-i18n="tagMarina">Marina view</span>
+        </div>
+        <div class="card-body">
+          <p class="area" data-i18n="p3area">Dubai Marina · Apartment</p>
+          <h3 data-i18n="p3title">Marina Gate Residence</h3>
+          <p data-i18n="p3desc">A bright corner apartment over the marina walk, with a wide balcony, hotel-style amenities and the tram at your door.</p>
+          <div class="specs">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M5 10V6h14v4"/></svg><span data-i18n="p3beds">2 beds</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 12h16v2a5 5 0 01-5 5H9a5 5 0 01-5-5v-2zM6 12V5a2 2 0 014 0"/></svg><span data-i18n="p3baths">3 baths</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="4" width="16" height="16"/><path d="M4 9h5V4M20 15h-5v5"/></svg>1,540 sq ft</span>
+          </div>
+          <div class="price-row">
+            <p class="price"><small data-i18n="asking">Asking price</small>AED 2,950,000</p>
+            <a class="wa" target="_blank" rel="noopener" data-wa="Marina Gate Residence, Dubai Marina (AED 2,950,000)" href="https://wa.me/971500000000?text=Hello%20LAYAN%20Estates%2C%20I%20would%20like%20details%20about%20Marina%20Gate%20Residence%2C%20Dubai%20Marina."><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg><span data-i18n="enquire">Enquire</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 Emirates Hills villa -->
+      <article class="card reveal" data-area="emirates" data-type="villa" data-price="42000000">
+        <div class="scene">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of an Emirates Hills villa beside a golf course">
+            <defs><linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9d8"/><stop offset="1" stop-color="#f2ecd8"/></linearGradient></defs>
+            <rect width="640" height="400" fill="url(#s4)"/><circle cx="110" cy="72" r="36" fill="#fff3cf"/>
+            <path d="M0 300 Q200 262 400 292 T640 284 V400 H0Z" fill="#7fa36b"/>
+            <path d="M0 340 Q220 310 440 336 T640 330 V400 H0Z" fill="#5d8a4e"/>
+            <g><rect x="205" y="176" width="250" height="118" fill="#fbf6ea"/><path d="M185 180 L330 116 L475 180Z" fill="#8a5a3b"/>
+            <rect x="300" y="228" width="58" height="66" fill="#4a3a28"/><rect x="232" y="208" width="44" height="52" fill="#7d9aa0"/><rect x="386" y="208" width="44" height="52" fill="#7d9aa0"/>
+            <rect x="318" y="150" width="24" height="34" fill="#fbf6ea"/><path d="M312 152 L330 134 L348 152Z" fill="#8a5a3b"/></g>
+            <g fill="#466b3c"><circle cx="130" cy="252" r="42"/><circle cx="168" cy="272" r="30"/><circle cx="520" cy="246" r="46"/><circle cx="482" cy="272" r="30"/></g>
+            <rect x="126" y="282" width="9" height="34" fill="#5d4630"/><rect x="516" y="278" width="9" height="36" fill="#5d4630"/>
+            <ellipse cx="330" cy="356" rx="150" ry="17" fill="#8fbc7d"/><circle cx="392" cy="350" r="5" fill="#fff"/><path d="M392 350v-26" stroke="#fff" stroke-width="2.4"/><path d="M392 324l20 6-20 6Z" fill="#c6a15b"/>
+          </svg>
+          <span class="tag" data-i18n="tagGolf">Golf course frontage</span>
+        </div>
+        <div class="card-body">
+          <p class="area" data-i18n="p4area">Emirates Hills · Villa</p>
+          <h3 data-i18n="p4title">Fairway Manor</h3>
+          <p data-i18n="p4desc">A classical family villa facing the fairway — double-height entrance, mature gardens and a guest wing for visiting parents.</p>
+          <div class="specs">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M5 10V6h14v4"/></svg><span data-i18n="p4beds">6 beds</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 12h16v2a5 5 0 01-5 5H9a5 5 0 01-5-5v-2zM6 12V5a2 2 0 014 0"/></svg><span data-i18n="p4baths">7 baths</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="4" width="16" height="16"/><path d="M4 9h5V4M20 15h-5v5"/></svg>9,850 sq ft</span>
+          </div>
+          <div class="price-row">
+            <p class="price"><small data-i18n="asking">Asking price</small>AED 42,000,000</p>
+            <a class="wa" target="_blank" rel="noopener" data-wa="Fairway Manor, Emirates Hills (AED 42,000,000)" href="https://wa.me/971500000000?text=Hello%20LAYAN%20Estates%2C%20I%20would%20like%20details%20about%20Fairway%20Manor%2C%20Emirates%20Hills."><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg><span data-i18n="enquire">Enquire</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 Business Bay apartment -->
+      <article class="card reveal" data-area="businessbay" data-type="apartment" data-price="1850000">
+        <div class="scene">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of Business Bay towers above the Dubai Water Canal">
+            <defs><linearGradient id="s5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2f45"/><stop offset=".7" stop-color="#6b5a6e"/><stop offset="1" stop-color="#c98a5e"/></linearGradient>
+            <linearGradient id="w5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5a63"/><stop offset="1" stop-color="#23202e"/></linearGradient></defs>
+            <rect width="640" height="400" fill="url(#s5)"/><circle cx="320" cy="252" r="52" fill="#f2c184" opacity=".9"/>
+            <g fill="#191b29"><rect x="56" y="120" width="76" height="190"/><rect x="150" y="76" width="62" height="234"/><rect x="424" y="92" width="70" height="218"/><rect x="510" y="148" width="80" height="162"/></g>
+            <path d="M250 310 L262 130 L274 310Z M366 310 L378 130 L390 310Z" fill="#141625"/>
+            <path d="M262 132 Q320 96 378 132" fill="none" stroke="#141625" stroke-width="12"/>
+            <g fill="#f0cd8a"><rect x="78" y="150" width="8" height="10"/><rect x="100" y="190" width="8" height="10"/><rect x="170" y="112" width="8" height="10"/><rect x="186" y="160" width="8" height="10"/><rect x="446" y="130" width="8" height="10"/><rect x="464" y="182" width="8" height="10"/><rect x="540" y="184" width="8" height="10"/><rect x="562" y="226" width="8" height="10"/></g>
+            <rect y="310" width="640" height="90" fill="url(#w5)"/>
+            <path d="M90 340h130M300 362h180M140 380h100" stroke="#f2c184" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+          </svg>
+          <span class="tag" data-i18n="tagCanal">Canal view</span>
+        </div>
+        <div class="card-body">
+          <p class="area" data-i18n="p5area">Business Bay · Apartment</p>
+          <h3 data-i18n="p5title">Canal Walk Apartment</h3>
+          <p data-i18n="p5desc">A smart one-bedroom above the canal promenade — ideal first Dubai base or a tidy rental in the city's business heart.</p>
+          <div class="specs">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M5 10V6h14v4"/></svg><span data-i18n="p5beds">1 bed</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 12h16v2a5 5 0 01-5 5H9a5 5 0 01-5-5v-2zM6 12V5a2 2 0 014 0"/></svg><span data-i18n="p5baths">2 baths</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="4" width="16" height="16"/><path d="M4 9h5V4M20 15h-5v5"/></svg>920 sq ft</span>
+          </div>
+          <div class="price-row">
+            <p class="price"><small data-i18n="asking">Asking price</small>AED 1,850,000</p>
+            <a class="wa" target="_blank" rel="noopener" data-wa="Canal Walk Apartment, Business Bay (AED 1,850,000)" href="https://wa.me/971500000000?text=Hello%20LAYAN%20Estates%2C%20I%20would%20like%20details%20about%20Canal%20Walk%20Apartment%2C%20Business%20Bay."><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg><span data-i18n="enquire">Enquire</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 Jumeirah Bay plot -->
+      <article class="card reveal" data-area="jumeirahbay" data-type="plot" data-price="68000000">
+        <div class="scene">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a Jumeirah Bay Island villa plot by the sea">
+            <defs><linearGradient id="s6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e7c8"/><stop offset="1" stop-color="#e8c9a0"/></linearGradient>
+            <linearGradient id="w6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f93a0"/><stop offset="1" stop-color="#24555f"/></linearGradient></defs>
+            <rect width="640" height="400" fill="url(#s6)"/><circle cx="120" cy="80" r="40" fill="#fff6da"/>
+            <path d="M0 262 Q180 226 360 252 T640 244 V400 H0Z" fill="url(#w6)"/>
+            <path d="M120 268 Q320 214 540 258 L560 300 Q330 262 100 306Z" fill="#f4e3c2"/>
+            <g stroke="#a9823f" stroke-width="2.4" stroke-dasharray="9 8" fill="none"><path d="M210 262 L320 236 L452 256 L430 286 L250 290Z"/></g>
+            <g><rect x="286" y="196" width="96" height="52" fill="#fbf8f1" opacity=".92"/><rect x="276" y="186" width="116" height="12" fill="#3c3428"/>
+            <rect x="302" y="212" width="26" height="36" fill="#33565e"/><rect x="340" y="212" width="26" height="36" fill="#33565e"/></g>
+            <path d="M334 186v-34" stroke="#a9823f" stroke-width="3"/><path d="M334 152l30 9-30 9Z" fill="#c6a15b"/>
+            <g stroke="#2e5b45" stroke-width="6" fill="none" stroke-linecap="round"><path d="M168 292 C164 252 160 230 148 208"/><path d="M148 208 C126 192 110 192 96 202M148 208 C144 184 132 172 116 168M148 208 C160 186 176 178 192 180"/></g>
+            <path d="M60 340h150M360 356h180M120 376h110" stroke="#fff" stroke-width="3" opacity=".5" stroke-linecap="round"/>
+          </svg>
+          <span class="tag" data-i18n="tagPlot">Rare island plot</span>
+        </div>
+        <div class="card-body">
+          <p class="area" data-i18n="p6area">Jumeirah Bay Island · Villa plot</p>
+          <h3 data-i18n="p6title">Seahorse Island Plot</h3>
+          <p data-i18n="p6desc">A rare chance to build your own address on the seahorse-shaped island, minutes from the Bulgari resort and marina.</p>
+          <div class="specs">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M5 10V6h14v4"/></svg><span data-i18n="p6beds">Build to suit</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 12h16v2a5 5 0 01-5 5H9a5 5 0 01-5-5v-2zM6 12V5a2 2 0 014 0"/></svg><span data-i18n="p6baths">Sea frontage</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="4" width="16" height="16"/><path d="M4 9h5V4M20 15h-5v5"/></svg>12,400 sq ft</span>
+          </div>
+          <div class="price-row">
+            <p class="price"><small data-i18n="asking">Asking price</small>AED 68,000,000</p>
+            <a class="wa" target="_blank" rel="noopener" data-wa="Seahorse Island Plot, Jumeirah Bay Island (AED 68,000,000)" href="https://wa.me/971500000000?text=Hello%20LAYAN%20Estates%2C%20I%20would%20like%20details%20about%20Seahorse%20Island%20Plot%2C%20Jumeirah%20Bay%20Island."><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg><span data-i18n="enquire">Enquire</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="empty" id="emptyState">
+      <b data-i18n="emptyTitle">No homes match that search yet</b>
+      <span data-i18n="emptyText">Try widening the budget or choosing another area — or message us and we will search off-market for you.</span>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section id="areas">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow" data-i18n="areasEyebrow">Neighbourhoods</p>
+      <h2><span data-i18n="areasH2a">Four addresses</span> <em data-i18n="areasH2b">Dubai is known by.</em></h2>
+      <p class="sub" data-i18n="areasSub">Each district has its own rhythm. Start with the life you want, then we find the door that opens onto it.</p>
+    </div>
+    <div class="areas-grid">
+      <article class="area-card reveal">
+        <svg class="bg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="a1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b07d"/><stop offset="1" stop-color="#7a4a2e"/></linearGradient></defs><rect width="400" height="520" fill="url(#a1)"/><circle cx="300" cy="110" r="46" fill="#fff0d2"/><path d="M200 520 C196 400 190 320 176 250" stroke="#3c2c1c" stroke-width="13" fill="none" stroke-linecap="round"/><g stroke="#3c2c1c" stroke-width="9" fill="none" stroke-linecap="round"><path d="M176 250 C130 214 92 208 56 226M176 250 C164 200 140 174 104 162M176 250 C200 202 236 184 276 188M176 250 C222 222 262 222 298 244"/></g><path d="M0 452 Q100 432 200 452 T400 452 V520 H0Z" fill="#2e6b62" opacity=".85"/></svg>
+        <div class="area-in"><h3 data-i18n="area1t">Palm Jumeirah</h3><p data-i18n="area1p">Beach villas, resort hotels and quiet fronds — island living ten minutes from the mainland.</p><p class="from" data-i18n="area1f">Villas from AED 12,000,000</p></div>
+      </article>
+      <article class="area-card reveal">
+        <svg class="bg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="a2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2038"/><stop offset="1" stop-color="#4a4360"/></linearGradient></defs><rect width="400" height="520" fill="url(#a2)"/><path d="M182 520 L194 240 L200 120 L206 240 L218 520Z" fill="#0f1220"/><rect x="198.6" y="86" width="2.8" height="40" fill="#c6a15b"/><g fill="#141830"><rect x="30" y="330" width="66" height="190"/><rect x="304" y="300" width="70" height="220"/></g><g fill="#f0cd8a"><rect x="196" y="300" width="7" height="10"/><rect x="50" y="370" width="8" height="10"/><rect x="328" y="344" width="8" height="10"/><rect x="196" y="400" width="7" height="10"/></g></svg>
+        <div class="area-in"><h3 data-i18n="area2t">Downtown Dubai</h3><p data-i18n="area2p">The boulevard, the fountains and the tower — the city's front room, lit every evening.</p><p class="from" data-i18n="area2f">Apartments from AED 1,600,000</p></div>
+      </article>
+      <article class="area-card reveal">
+        <svg class="bg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="a3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8d2dc"/><stop offset="1" stop-color="#e9f2ec"/></linearGradient></defs><rect width="400" height="520" fill="url(#a3)"/><g fill="#f4efe0"><rect x="40" y="180" width="62" height="260"/><rect x="122" y="120" width="74" height="320"/><rect x="216" y="200" width="58" height="240"/><rect x="292" y="152" width="68" height="288"/></g><g stroke="#5d7d84" stroke-width="5" opacity=".7"><path d="M136 160h46M136 200h46M136 240h46M306 196h40M306 236h40M306 276h40"/></g><rect y="440" width="400" height="80" fill="#2e7d8c"/><path d="M120 476 L240 476 L218 496 L144 496Z" fill="#fbf8f1"/></svg>
+        <div class="area-in"><h3 data-i18n="area3t">Dubai Marina</h3><p data-i18n="area3p">Yachts, café terraces and a seven-kilometre promenade — apartment life with a harbour view.</p><p class="from" data-i18n="area3f">Apartments from AED 950,000</p></div>
+      </article>
+      <article class="area-card reveal">
+        <svg class="bg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="a4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9d8"/><stop offset="1" stop-color="#a9c39a"/></linearGradient></defs><rect width="400" height="520" fill="url(#a4)"/><circle cx="90" cy="96" r="38" fill="#fff3cf"/><path d="M0 400 Q120 362 240 392 T400 384 V520 H0Z" fill="#5d8a4e"/><g><rect x="118" y="272" width="170" height="96" fill="#fbf6ea"/><path d="M102 276 L203 218 L304 276Z" fill="#8a5a3b"/><rect x="182" y="312" width="42" height="56" fill="#4a3a28"/></g><g fill="#466b3c"><circle cx="66" cy="340" r="38"/><circle cx="338" cy="330" r="42"/></g></svg>
+        <div class="area-in"><h3 data-i18n="area4t">Emirates Hills</h3><p data-i18n="area4p">Golf-course villas behind green gates — Dubai's most established address for family estates.</p><p class="from" data-i18n="area4f">Villas from AED 18,000,000</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="dark">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow" data-i18n="svcEyebrow">Services</p>
+      <h2><span data-i18n="svcH2a">One team, from first viewing</span> <em data-i18n="svcH2b">to final key.</em></h2>
+      <p class="sub" data-i18n="svcSub">Buying, selling or building a portfolio — the same advisor stays with you, in English or Arabic, on WhatsApp whenever you need them.</p>
+    </div>
+    <div class="svc-grid reveal">
+      <article class="svc"><p class="num">01</p><h3 data-i18n="svc1t">Buy</h3><p data-i18n="svc1p">A shortlist built around your life, private viewings within 48 hours, and honest advice on price, service charges and resale.</p></article>
+      <article class="svc"><p class="num">02</p><h3 data-i18n="svc2t">Sell</h3><p data-i18n="svc2p">Valuation grounded in recent comparable sales, photography and staging guidance, and a quiet launch to our buyer list first.</p></article>
+      <article class="svc"><p class="num">03</p><h3 data-i18n="svc3t">Off-plan</h3><p data-i18n="svc3p">Early access to new launches with payment-plan comparisons, developer track records and exit maths shown before you reserve.</p></article>
+      <article class="svc"><p class="num">04</p><h3 data-i18n="svc4t">Property management</h3><p data-i18n="svc4p">Tenant finding, rent collection, maintenance and renewals handled for you, with a clear monthly statement.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow" data-i18n="procEyebrow">How it works</p>
+      <h2><span data-i18n="procH2a">Four calm steps</span> <em data-i18n="procH2b">to your front door.</em></h2>
+    </div>
+    <div class="steps">
+      <article class="step reveal"><b>1</b><h3 data-i18n="step1t">Tell us the life</h3><p data-i18n="step1p">Message us on WhatsApp with your budget, areas and must-haves. Five minutes is enough to begin.</p></article>
+      <article class="step reveal"><b>2</b><h3 data-i18n="step2t">See a short list</h3><p data-i18n="step2p">We send a small, honest selection — including homes never advertised — with full costs explained.</p></article>
+      <article class="step reveal"><b>3</b><h3 data-i18n="step3t">View privately</h3><p data-i18n="step3p">Private appointments at your pace, video walkthroughs if you are abroad, and no pressure to decide on the day.</p></article>
+      <article class="step reveal"><b>4</b><h3 data-i18n="step4t">Transfer &amp; keys</h3><p data-i18n="step4p">We coordinate the memorandum, trustee appointment and handover, then stay available after you move in.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section id="calculator" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow" data-i18n="calcEyebrow">Mortgage calculator</p>
+      <h2><span data-i18n="calcH2a">What would it cost</span> <em data-i18n="calcH2b">each month?</em></h2>
+      <p class="sub" data-i18n="calcSub">Slide the figures to estimate a monthly payment. For illustration only — a bank will confirm your exact rate and eligibility.</p>
+    </div>
+    <div class="calc reveal">
+      <div>
+        <div class="field">
+          <label for="cPrice"><span data-i18n="calcPrice">Property price</span><output id="oPrice">AED 2,950,000</output></label>
+          <input type="range" id="cPrice" min="500000" max="20000000" step="50000" value="2950000">
+        </div>
+        <div class="field">
+          <label for="cDown"><span data-i18n="calcDown">Down payment</span><output id="oDown">25%</output></label>
+          <input type="range" id="cDown" min="20" max="80" step="1" value="25">
+        </div>
+        <div class="field">
+          <label for="cYears"><span data-i18n="calcYears">Loan term (years)</span><output id="oYears">25</output></label>
+          <input type="range" id="cYears" min="5" max="30" step="1" value="25">
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label for="cRate"><span data-i18n="calcRate">Interest rate (per year)</span><output id="oRate">4.5%</output></label>
+          <input type="range" id="cRate" min="2" max="9" step="0.1" value="4.5">
+        </div>
+        <p class="calc-note" data-i18n="calcNote">Estimate excludes Dubai Land Department fees, bank charges and insurance. Figures update as you slide.</p>
+      </div>
+      <div class="result" aria-live="polite">
+        <small data-i18n="calcMonthly">Estimated monthly payment</small>
+        <p class="monthly" id="rMonthly">AED 0</p>
+        <div class="rows">
+          <div><span data-i18n="calcDeposit">Down payment due</span><b id="rDeposit">AED 0</b></div>
+          <div><span data-i18n="calcLoan">Loan amount</span><b id="rLoan">AED 0</b></div>
+          <div><span data-i18n="calcTotal">Total repaid over term</span><b id="rTotal">AED 0</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow" data-i18n="faqEyebrow">Questions</p>
+      <h2><span data-i18n="faqH2a">Asked often,</span> <em data-i18n="faqH2b">answered plainly.</em></h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary data-i18n="faq1q">Can foreigners buy property in Dubai?</summary>
+        <p data-i18n="faq1a">Yes. In designated freehold areas — including Palm Jumeirah, Downtown Dubai, Dubai Marina, Emirates Hills and Business Bay — buyers of any nationality can own property outright, with title registered at the Dubai Land Department.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq2q">What extra costs should I budget for?</summary>
+        <p data-i18n="faq2a">Plan for the Dubai Land Department transfer fee (typically 4% of the price), trustee and registration fees, and — if you take a mortgage — bank arrangement and valuation charges. We itemise every cost before you reserve.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq3q">Can I view homes if I live outside the UAE (United Arab Emirates)?</summary>
+        <p data-i18n="faq3a">Absolutely. We arrange live video walkthroughs, share floor plans and service-charge history, and can hold a property while you travel. Many of our concept clients complete the whole purchase from abroad.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq4q">Does buying qualify me for a residence visa?</summary>
+        <p data-i18n="faq4a">Property investment can support residence visa routes, including the 10-year Golden Visa at higher investment levels. Rules change, so we connect you with a licensed advisor to confirm your position before you commit.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="cta">
+  <div class="wrap reveal">
+    <p class="eyebrow" style="justify-content:center" data-i18n="ctaEyebrow">Begin the conversation</p>
+    <h2><span data-i18n="ctaH2a">Your Dubai address</span> <em data-i18n="ctaH2b">starts with one message.</em></h2>
+    <p class="sub" data-i18n="ctaSub">Tell us the area, the budget and the life you are picturing. We reply with a short list — not a flood of listings.</p>
+    <div class="cta-btns">
+      <a class="btn brass" id="ctaWa" target="_blank" rel="noopener" href="https://wa.me/971500000000?text=Hello%20LAYAN%20Estates%2C%20I%20am%20looking%20for%20a%20home%20in%20Dubai."><span data-i18n="ctaWa">Message on WhatsApp</span></a>
+      <a class="btn ghost" href="#listings" data-i18n="ctaBrowse">Browse the collection</a>
+    </div>
+    <p class="demo-num"><span data-i18n="ctaNum">Demo number:</span> <span dir="ltr">+971 50 000 0000</span> · <span data-i18n="ctaNumNote">placeholder for this concept</span></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <b>LAYAN</b>
+        <p style="margin-top:12px;max-width:38ch" data-i18n="footAbout">A concept luxury brokerage for Dubai's finest addresses — imagined, designed and built as a demonstration.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footExplore">Explore</h4>
+        <ul>
+          <li><a href="#listings" data-i18n="navListings">Listings</a></li>
+          <li><a href="#areas" data-i18n="navAreas">Areas</a></li>
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#calculator" data-i18n="navCalc">Mortgage</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footContact">Contact (demo)</h4>
+        <ul>
+          <li><span dir="ltr">+971 50 000 0000</span></li>
+          <li data-i18n="footAddr">Concept office: Boulevard Point, Downtown Dubai</li>
+          <li data-i18n="footHours">Daily, 9:00–21:00 Gulf Standard Time</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p><strong style="color:#e8d5ae" data-i18n="legalDemo">Demo concept.</strong> <span data-i18n="legalText">LAYAN Estates is a fictional brand. Listings, prices and figures on this page are illustrative concept copy — no property is offered for sale here.</span></p>
+      <p><span data-i18n="legalBy">Demo concept created by ZOVAR — One Partner. Every AI System.</span> <a href="https://jaspal000.github.io/zovar-agency/" target="_blank" rel="noopener">jaspal000.github.io/zovar-agency</a></p>
+      <p data-i18n="legalCopy">© 2026 LAYAN Estates (demo concept). Illustrations are original artwork created for this demonstration.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" id="floatWa" target="_blank" rel="noopener" aria-label="WhatsApp" href="https://wa.me/971500000000?text=Hello%20LAYAN%20Estates%2C%20I%20am%20looking%20for%20a%20home%20in%20Dubai.">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+</a>
+
+<script>
+(function(){
+"use strict";
+document.documentElement.classList.add("js");
+
+var T = {
+en:{},
+ar:{
+brandSub:"العقارية · دبي",navListings:"العقارات",navAreas:"المناطق",navServices:"الخدمات",navCalc:"التمويل",navFaq:"الأسئلة الشائعة",navCta:"احجز معاينة",
+badge:"نموذج تجريبي · علامة خيالية",
+heroA:"منازل دبي،",heroB:"تُختار بهدوء،",heroC:"وتُعاش بجمال.",
+lede:"«ليان العقارية» نموذج تجريبي لشركة وساطة عقارية فاخرة للمشترين الباحثين عن خيارات أقل وأفضل — فلل في نخلة جميرا، وبنتهاوس فوق وسط مدينة دبي، وشقق حيث يلتقي المرسى بضوء الصباح.",
+heroCardTag:"مميز · عقار تجريبي",heroCardTitle:"منزل السعفة",heroCardArea:"نخلة جميرا · فيلا على السعفة",heroCardSpecs:"5 غرف نوم · 6 حمّامات · 7,200 قدم مربع",heroCardPrice:"38.5 مليون درهم",
+searchArea:"المنطقة",searchType:"نوع العقار",searchBudget:"الحد الأقصى للميزانية",searchBtn:"ابحث عن منزل",
+optAllAreas:"كل المناطق",optPalm:"نخلة جميرا",optDowntown:"وسط مدينة دبي",optMarina:"دبي مارينا",optEmirates:"تلال الإمارات",optBay:"الخليج التجاري",optJBay:"جزيرة خليج جميرا",
+optAllTypes:"كل الأنواع",optVilla:"فيلا",optPent:"بنتهاوس",optApt:"شقة",optPlot:"أرض / أرض فيلا",optAnyBudget:"أي ميزانية",
+stat1:"عقاراً مختاراً بعناية",stat2:"منطقة راقية نغطيها",stat3:"لمعاينة خاصة",stat4:"لغتان: الإنجليزية والعربية",
+statsNote:"أرقام توضيحية لعرض التصميم فقط — هذه علامة تجريبية خيالية وليست شركة وساطة حقيقية.",
+listEyebrow:"المجموعة المميزة",listH2a:"ستة منازل تستحق",listH2b:"وقتك بعد الظهر.",
+listSub:"قائمة قصيرة ومدروسة. كل استفسار يفتح واتساب ورسالة العقار مكتوبة لك مسبقاً — بلا نماذج وبلا انتظار.",
+countLabel:"منزل يطابق بحثك",
+tagBeach:"شاطئ خاص",tagPent:"بنتهاوس طابق كامل",tagMarina:"إطلالة على المرسى",tagGolf:"واجهة على ملعب الغولف",tagCanal:"إطلالة على القناة",tagPlot:"أرض جزيرة نادرة",
+asking:"السعر المطلوب",enquire:"استفسر",
+p1area:"نخلة جميرا · فيلا على السعفة",p1title:"منزل السعفة",p1desc:"فيلا حدائقية على سعفة هادئة بشاطئ رملي خاص وتراس مجلس مظلل وإطلالات غروب على الخليج.",p1beds:"5 غرف نوم",p1baths:"6 حمّامات",
+p2area:"وسط مدينة دبي · بنتهاوس",p2title:"مسكن تاج البوليفارد",p2desc:"منزل بطابق كامل فوق البوليفارد بإطلالة على النافورة وبهو مصعد خاص وتراس محيطي لعرض المساء.",p2beds:"4 غرف نوم",p2baths:"5 حمّامات",
+p3area:"دبي مارينا · شقة",p3title:"مسكن بوابة المارينا",p3desc:"شقة زاوية مشرقة فوق ممشى المرسى، بشرفة واسعة ومرافق بمستوى الفنادق والترام عند بابك.",p3beds:"غرفتا نوم",p3baths:"3 حمّامات",
+p4area:"تلال الإمارات · فيلا",p4title:"قصر الممر الأخضر",p4desc:"فيلا عائلية كلاسيكية تطل على ملعب الغولف — مدخل بارتفاع طابقين وحدائق ناضجة وجناح للضيوف.",p4beds:"6 غرف نوم",p4baths:"7 حمّامات",
+p5area:"الخليج التجاري · شقة",p5title:"شقة ممشى القناة",p5desc:"شقة ذكية بغرفة نوم واحدة فوق ممشى القناة — قاعدة أولى مثالية في دبي أو استثمار إيجاري مرتب في قلب الأعمال.",p5beds:"غرفة نوم واحدة",p5baths:"حمّامان",
+p6area:"جزيرة خليج جميرا · أرض فيلا",p6title:"أرض جزيرة فرس البحر",p6desc:"فرصة نادرة لبناء عنوانك الخاص على جزيرة على شكل فرس البحر، على بعد دقائق من منتجع ومرسى بولغاري.",p6beds:"ابنِ حسب ذوقك",p6baths:"واجهة بحرية",
+emptyTitle:"لا توجد منازل مطابقة بعد",emptyText:"جرّب توسيع الميزانية أو اختيار منطقة أخرى — أو راسلنا وسنبحث لك خارج السوق.",
+areasEyebrow:"الأحياء",areasH2a:"أربعة عناوين",areasH2b:"تُعرَف بها دبي.",
+areasSub:"لكل منطقة إيقاعها الخاص. ابدأ بالحياة التي تريدها، وسنجد الباب الذي يفتح عليها.",
+area1t:"نخلة جميرا",area1p:"فلل شاطئية وفنادق منتجعات وسعف هادئة — حياة جزيرة على بعد عشر دقائق من البر الرئيسي.",area1f:"فلل ابتداءً من 12,000,000 درهم",
+area2t:"وسط مدينة دبي",area2p:"البوليفارد والنافورة والبرج — صالون المدينة المضيء كل مساء.",area2f:"شقق ابتداءً من 1,600,000 درهم",
+area3t:"دبي مارينا",area3p:"يخوت وتراسات مقاهٍ وممشى بطول سبعة كيلومترات — حياة شقق بإطلالة على الميناء.",area3f:"شقق ابتداءً من 950,000 درهم",
+area4t:"تلال الإمارات",area4p:"فلل على ملعب الغولف خلف بوابات خضراء — أعرق عناوين دبي للقصور العائلية.",area4f:"فلل ابتداءً من 18,000,000 درهم",
+svcEyebrow:"الخدمات",svcH2a:"فريق واحد، من أول معاينة",svcH2b:"إلى المفتاح الأخير.",
+svcSub:"شراءً أو بيعاً أو بناء محفظة — المستشار نفسه يبقى معك، بالإنجليزية أو العربية، عبر واتساب متى احتجته.",
+svc1t:"الشراء",svc1p:"قائمة مختصرة مبنية حول حياتك، ومعاينات خاصة خلال 48 ساعة، ونصيحة صادقة حول السعر ورسوم الخدمة وإعادة البيع.",
+svc2t:"البيع",svc2p:"تقييم مستند إلى مبيعات مقارنة حديثة، وإرشاد للتصوير والتجهيز، وإطلاق هادئ لقائمة مشترينا أولاً.",
+svc3t:"على المخطط",svc3p:"وصول مبكر إلى الإطلاقات الجديدة مع مقارنة خطط الدفع وسجل المطوّر وحسابات الخروج قبل الحجز.",
+svc4t:"إدارة العقارات",svc4p:"إيجاد المستأجر وتحصيل الإيجار والصيانة والتجديدات تُدار عنك، مع كشف شهري واضح.",
+procEyebrow:"كيف نعمل",procH2a:"أربع خطوات هادئة",procH2b:"إلى باب منزلك.",
+step1t:"أخبرنا عن الحياة",step1p:"راسلنا عبر واتساب بميزانيتك ومناطقك ومتطلباتك الأساسية. خمس دقائق تكفي للبدء.",
+step2t:"شاهد قائمة قصيرة",step2p:"نرسل مجموعة صغيرة وصادقة — تشمل منازل غير معلنة — مع شرح كامل للتكاليف.",
+step3t:"عاين بخصوصية",step3p:"مواعيد خاصة على إيقاعك، وجولات فيديو إن كنت بالخارج، وبلا ضغط للقرار في اليوم نفسه.",
+step4t:"النقل والمفاتيح",step4p:"ننسّق مذكرة التفاهم وموعد الأمين والتسليم، ثم نبقى متاحين بعد انتقالك.",
+calcEyebrow:"حاسبة التمويل العقاري",calcH2a:"كم ستكلّف",calcH2b:"كل شهر؟",
+calcSub:"حرّك الأرقام لتقدير الدفعة الشهرية. للتوضيح فقط — البنك سيؤكد سعرك الدقيق وأهليتك.",
+calcPrice:"سعر العقار",calcDown:"الدفعة الأولى",calcYears:"مدة القرض (سنوات)",calcRate:"سعر الفائدة (سنوياً)",
+calcNote:"التقدير لا يشمل رسوم دائرة الأراضي والأملاك في دبي ورسوم البنك والتأمين. تتحدث الأرقام أثناء التحريك.",
+calcMonthly:"الدفعة الشهرية التقديرية",calcDeposit:"الدفعة الأولى المستحقة",calcLoan:"مبلغ القرض",calcTotal:"إجمالي المسدد خلال المدة",
+faqEyebrow:"أسئلة",faqH2a:"تُسأل كثيراً،",faqH2b:"وتُجاب بوضوح.",
+faq1q:"هل يستطيع الأجانب شراء عقار في دبي؟",
+faq1a:"نعم. في مناطق التملك الحر المخصصة — ومنها نخلة جميرا ووسط مدينة دبي ودبي مارينا وتلال الإمارات والخليج التجاري — يمكن للمشترين من أي جنسية التملك الكامل، مع تسجيل الملكية لدى دائرة الأراضي والأملاك في دبي.",
+faq2q:"ما التكاليف الإضافية التي أخطط لها؟",
+faq2a:"خطط لرسوم نقل الملكية لدى دائرة الأراضي والأملاك (عادة 4٪ من السعر) ورسوم الأمين والتسجيل، وإن أخذت تمويلاً فرسوم ترتيب البنك والتقييم. نفصّل كل تكلفة قبل الحجز.",
+faq3q:"هل يمكنني معاينة المنازل إن كنت أعيش خارج الإمارات العربية المتحدة؟",
+faq3a:"بالتأكيد. نرتّب جولات فيديو مباشرة ونشارك المخططات وسجل رسوم الخدمة، ويمكننا حجز عقار أثناء سفرك. كثير من عملاء هذا النموذج يكملون الشراء كاملاً من الخارج.",
+faq4q:"هل يؤهلني الشراء لتأشيرة إقامة؟",
+faq4a:"يمكن للاستثمار العقاري دعم مسارات تأشيرة الإقامة، ومنها التأشيرة الذهبية لعشر سنوات عند مستويات استثمار أعلى. القواعد تتغير، لذا نصلّك بمستشار مرخّص لتأكيد وضعك قبل الالتزام.",
+ctaEyebrow:"ابدأ المحادثة",ctaH2a:"عنوانك في دبي",ctaH2b:"يبدأ برسالة واحدة.",
+ctaSub:"أخبرنا بالمنطقة والميزانية والحياة التي تتصورها. نرد بقائمة قصيرة — لا بسيل من الإعلانات.",
+ctaWa:"راسلنا عبر واتساب",ctaBrowse:"تصفح المجموعة",ctaNum:"رقم تجريبي:",ctaNumNote:"رقم مؤقت لهذا النموذج",
+footAbout:"نموذج تجريبي لشركة وساطة فاخرة لأرقى عناوين دبي — متخيَّل ومصمَّم ومبني كعرض توضيحي.",
+footExplore:"استكشف",footContact:"التواصل (تجريبي)",footAddr:"مكتب النموذج: بوليفارد بوينت، وسط مدينة دبي",footHours:"يومياً، 9:00–21:00 بتوقيت الخليج",
+legalDemo:"نموذج تجريبي.",legalText:"«ليان العقارية» علامة خيالية. العقارات والأسعار والأرقام في هذه الصفحة نصوص توضيحية — لا يُعرض أي عقار للبيع هنا.",
+legalBy:"نموذج تجريبي من إنشاء ZOVAR — شريك واحد. كل أنظمة الذكاء الاصطناعي.",
+legalCopy:"© 2026 ليان العقارية (نموذج تجريبي). الرسوم أعمال أصلية أُنشئت لهذا العرض."
+}};
+
+/* store English originals from DOM */
+var nodes = document.querySelectorAll("[data-i18n]");
+nodes.forEach(function(n){ T.en[n.getAttribute("data-i18n")] = n.textContent; });
+
+var lang = "en";
+var waGeneric = {
+  en:"Hello LAYAN Estates, I am looking for a home in Dubai.",
+  ar:"مرحباً ليان العقارية، أبحث عن منزل في دبي."
+};
+function applyLang(next){
+  lang = next;
+  var dict = T[lang];
+  nodes.forEach(function(n){
+    var k = n.getAttribute("data-i18n");
+    if(dict[k] != null) n.textContent = dict[k];
+  });
+  document.documentElement.lang = lang === "ar" ? "ar" : "en";
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.getElementById("langToggle").textContent = lang === "ar" ? "English" : "العربية";
+  document.querySelectorAll("[data-wa]").forEach(function(a){
+    var msg = lang === "ar"
+      ? "مرحباً ليان العقارية، أود تفاصيل عن: " + a.getAttribute("data-wa")
+      : "Hello LAYAN Estates, I would like details about " + a.getAttribute("data-wa") + ".";
+    a.href = "https://wa.me/971500000000?text=" + encodeURIComponent(msg);
+  });
+  ["ctaWa","floatWa"].forEach(function(id){
+    document.getElementById(id).href = "https://wa.me/971500000000?text=" + encodeURIComponent(waGeneric[lang]);
+  });
+  calc();
+}
+document.getElementById("langToggle").addEventListener("click",function(){
+  applyLang(lang === "en" ? "ar" : "en");
+});
+
+/* ---------- filter ---------- */
+var cards = Array.prototype.slice.call(document.querySelectorAll("#listingGrid .card"));
+function filter(scroll){
+  var area = document.getElementById("fArea").value;
+  var type = document.getElementById("fType").value;
+  var budget = parseInt(document.getElementById("fBudget").value,10) || 0;
+  var shown = 0;
+  cards.forEach(function(c){
+    var ok = (area==="all" || c.dataset.area===area)
+          && (type==="all" || c.dataset.type===type)
+          && (budget===0 || parseInt(c.dataset.price,10) <= budget);
+    c.hidden = !ok;
+    if(ok){ shown++; c.classList.add("in"); }
+  });
+  document.getElementById("resultCount").textContent = shown;
+  document.getElementById("emptyState").classList.toggle("show", shown===0);
+  if(scroll) document.getElementById("listings").scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("searchForm").addEventListener("submit",function(e){ e.preventDefault(); filter(true); });
+["fArea","fType","fBudget"].forEach(function(id){
+  document.getElementById(id).addEventListener("change",function(){ filter(false); });
+});
+
+/* ---------- calculator ---------- */
+function fmt(n){
+  var s = Math.round(n).toLocaleString("en-US");
+  return lang === "ar" ? s + " درهم" : "AED " + s;
+}
+function calc(){
+  var price = +document.getElementById("cPrice").value;
+  var downPct = +document.getElementById("cDown").value;
+  var years = +document.getElementById("cYears").value;
+  var rate = +document.getElementById("cRate").value;
+  var deposit = price * downPct / 100;
+  var loan = price - deposit;
+  var r = rate / 100 / 12, n = years * 12;
+  var monthly = r > 0 ? loan * r / (1 - Math.pow(1+r,-n)) : loan / n;
+  document.getElementById("oPrice").textContent = fmt(price);
+  document.getElementById("oDown").textContent = downPct + "%";
+  document.getElementById("oYears").textContent = years;
+  document.getElementById("oRate").textContent = rate.toFixed(1) + "%";
+  document.getElementById("rMonthly").textContent = fmt(monthly);
+  document.getElementById("rDeposit").textContent = fmt(deposit);
+  document.getElementById("rLoan").textContent = fmt(loan);
+  document.getElementById("rTotal").textContent = fmt(monthly * n);
+}
+["cPrice","cDown","cYears","cRate"].forEach(function(id){
+  document.getElementById(id).addEventListener("input",calc);
+});
+calc();
+
+/* ---------- reveal ---------- */
+var revealEls = document.querySelectorAll(".reveal");
+if("IntersectionObserver" in window){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  },{threshold:.12});
+  revealEls.forEach(function(el){ io.observe(el); });
+  /* fail-safe: reveal everything after 2.5s regardless */
+  setTimeout(function(){ revealEls.forEach(function(el){ el.classList.add("in"); }); },2500);
+}else{
+  revealEls.forEach(function(el){ el.classList.add("in"); });
+}
+})();
+</script>
+</body>
+</html>
